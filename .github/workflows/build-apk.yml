@@ -23,10 +23,13 @@ jobs:
         working-directory: native-android
         run: |
           gradle assembleRelease bundleRelease --no-daemon
-      - name: Sign Release APK
+      - name: Sign Release APK & AAB
         run: |
           keytool -genkey -v -keystore native-android/release.jks -alias alfahd -keyalg RSA -keysize 2048 -validity 10000 -storepass Alfahd2026! -keypass Alfahd2026! -dname "CN=AlFahd App, O=AlFahd, C=EG"
-          ${ANDROID_HOME}/build-tools/*/apksigner sign --ks native-android/release.jks --ks-pass pass:Alfahd2026! --out al-fahd-release-signed.apk native-android/app/build/outputs/apk/release/app-release-unsigned.apk
+          BT_DIR=$(ls -d "${ANDROID_HOME}"/build-tools/* | sort -V | tail -n 1)
+          "${BT_DIR}/zipalign" -v -p 4 native-android/app/build/outputs/apk/release/app-release-unsigned.apk al-fahd-aligned.apk
+          "${BT_DIR}/apksigner" sign --ks native-android/release.jks --ks-pass pass:Alfahd2026! --out al-fahd-release-signed.apk al-fahd-aligned.apk
+          jarsigner -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore native-android/release.jks -storepass Alfahd2026! native-android/app/build/outputs/bundle/release/app-release.aab alfahd
       - uses: actions/upload-artifact@v4
         with:
           name: AlFahd-Native-Android-Signed
