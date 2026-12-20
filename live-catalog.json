@@ -1,10 +1,12 @@
 {
   "version": "3.9.0",
-  "updatedAt": 1797707081104,
-  "feedSig": "bd92e50a13b2",
+  "updatedAt": 1797775027250,
+  "feedSig": "02f21e8788b3",
   "mediaBaseUrl": "https://raw.githubusercontent.com/mahmoudzohry015-bot/al-fahd-superapp/main/public",
   "meta": {
     "version": "3.9.0",
+    "latestApkVersion": "3.9.0",
+    "latestApkUrl": "https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.0/Orderak-v3.9.0.apk",
     "theme": "classic",
     "mediaBaseUrl": "https://raw.githubusercontent.com/mahmoudzohry015-bot/al-fahd-superapp/main/public",
     "banners": [
@@ -17,9 +19,9 @@
         "theme": "light"
       }
     ],
-    "createdAt": 1797707080813,
-    "lastBackupAt": 1797707080813,
-    "feedSig": "bd92e50a13b2",
+    "createdAt": 1797775026635,
+    "lastBackupAt": 1797775026635,
+    "feedSig": "02f21e8788b3",
     "bundledMedia": [
       "img/b_e69cbbbf-b2f9-4a97-9cd0-ee121b45095b.jpg",
       "img/b_f14d566d-5034-4782-a0f5-e0464cd52566.jpg",
@@ -214,6 +216,7 @@
       "img/yaqoot_burger.jpg",
       "reels/ai_flow_burger.mp4",
       "reels/ai_flow_duo.mp4",
+      "reels/ai_flow_microbus.mp4",
       "reels/ai_flow_morph.mp4",
       "reels/fb_bro_1.mp4",
       "reels/fb_bro_2.mp4",
@@ -228,6 +231,7 @@
       "reels/orderak_full_movie.mp4",
       "reels/posters/ai_flow_burger.jpg",
       "reels/posters/ai_flow_duo.jpg",
+      "reels/posters/ai_flow_microbus.jpg",
       "reels/posters/ai_flow_morph.jpg",
       "reels/posters/fb_bro_1.jpg",
       "reels/posters/fb_bro_2.jpg",
@@ -416,7 +420,7 @@
         }
       ],
       "facebookUrl": "https://www.facebook.com/Broastaky",
-      "address": "شارع جمال عبد الناصر، مركز كفر شكر، القليوبية (وفرع بنها: شارع الاستاد)",
+      "address": "شارع جمال عبد الناصر (والفرع الثاني بكفر شكر افتُتح في 17 ديسمبر) | وفرع بنها: شارع الاستاد",
       "lat": 30.5471,
       "lng": 31.2673,
       "discountPct": 0,
@@ -7922,13 +7926,13 @@
           "text": "كريب سوبر جوستو يكفي فردين وحشوته غنية جداً."
         }
       ],
-      "facebookUrl": "https://www.facebook.com/search/top?q=Gusto%20Banha",
+      "facebookUrl": "https://www.facebook.com/justobanha",
       "address": "الفلل تقاطع ش 10 مع ش 6 بجوار مركز تيوليب | و3 فروع أخرى ببنها",
       "lat": 30.4648,
       "lng": 31.1815,
       "discountPct": 0,
-      "discountBadge": "السعر الرسمي للمطعم",
-      "realOffersCount": 0,
+      "discountBadge": "🔥 1 عروض رسمية من المطعم",
+      "realOffersCount": 1,
       "cashbackPct": 0,
       "prepMinutes": 25,
       "rating": 4.8,
@@ -7942,6 +7946,34 @@
       "items": [
         {
           "id": "it_f0e3b3d0d7",
+          "name": "عرض +18 من جوستو بلص (كريب +18 + 1 استينج)",
+          "cat": "عروض جوستو الرسمية (ديسمبر 2026)",
+          "originalPrice": 170,
+          "price": 170,
+          "discountPct": 0,
+          "isRealOffer": true,
+          "img": "img/crepe_savory.jpg",
+          "descr": "عرض 19 ديسمبر النشط: كريب +18 + واحدة استينج بـ 170 جنيه فقط",
+          "available": true,
+          "popular": true,
+          "isPlaceholder": false,
+          "addons": [
+            {
+              "name": "حجم كبير / دبل",
+              "price": 25
+            },
+            {
+              "name": "إضافة صوص جبنة شيدر",
+              "price": 15
+            },
+            {
+              "name": "إضافة بطاطس ومشروب",
+              "price": 35
+            }
+          ]
+        },
+        {
+          "id": "it_eb188a3107",
           "name": "بانيه كوكي بارد",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 85,
@@ -7999,7 +8031,7 @@
           ]
         },
         {
-          "id": "it_eb188a3107",
+          "id": "it_47a86a6aeb",
           "name": "بانيه كوكي حار",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 85,
@@ -8057,7 +8089,7 @@
           ]
         },
         {
-          "id": "it_47a86a6aeb",
+          "id": "it_47ecbfdaf1",
           "name": "كرسبي فريش",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 120,
@@ -8115,7 +8147,7 @@
           ]
         },
         {
-          "id": "it_47ecbfdaf1",
+          "id": "it_9c21ff58ec",
           "name": "بانيه فريش",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 120,
@@ -8125,7 +8157,7 @@
           "img": "img/dish_ribs_grill.jpg",
           "descr": "قطع دجاج باردة + توابل جوستو (حجم L: 120 ج / حجم XL: 150 ج)",
           "available": true,
-          "popular": true,
+          "popular": false,
           "isPlaceholder": false,
           "sizes": [
             {
@@ -8173,7 +8205,7 @@
           ]
         },
         {
-          "id": "it_9c21ff58ec",
+          "id": "it_3fbdc70138",
           "name": "تشكين هالبينو",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8231,7 +8263,7 @@
           ]
         },
         {
-          "id": "it_3fbdc70138",
+          "id": "it_4e73975174",
           "name": "ميكس فراخ",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8289,7 +8321,7 @@
           ]
         },
         {
-          "id": "it_4e73975174",
+          "id": "it_bd8fb1e9c7",
           "name": "استربس",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 120,
@@ -8347,7 +8379,7 @@
           ]
         },
         {
-          "id": "it_bd8fb1e9c7",
+          "id": "it_8dce93ad02",
           "name": "ريمي",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8405,7 +8437,7 @@
           ]
         },
         {
-          "id": "it_8dce93ad02",
+          "id": "it_12bd5ad844",
           "name": "فاهيتا",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 120,
@@ -8463,7 +8495,7 @@
           ]
         },
         {
-          "id": "it_12bd5ad844",
+          "id": "it_4dde8ab9b7",
           "name": "سوبر بلو",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 130,
@@ -8521,7 +8553,7 @@
           ]
         },
         {
-          "id": "it_4dde8ab9b7",
+          "id": "it_875aff44ae",
           "name": "تشكن رانش",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 120,
@@ -8579,7 +8611,7 @@
           ]
         },
         {
-          "id": "it_875aff44ae",
+          "id": "it_e165071b41",
           "name": "كريب +18",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8637,7 +8669,7 @@
           ]
         },
         {
-          "id": "it_e165071b41",
+          "id": "it_6d0943c899",
           "name": "شيتوس",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8695,7 +8727,7 @@
           ]
         },
         {
-          "id": "it_6d0943c899",
+          "id": "it_7a4bd89ebf",
           "name": "زينو ميل",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8753,7 +8785,7 @@
           ]
         },
         {
-          "id": "it_7a4bd89ebf",
+          "id": "it_16e060b8ab",
           "name": "زنجر سوبريم",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8811,7 +8843,7 @@
           ]
         },
         {
-          "id": "it_16e060b8ab",
+          "id": "it_4574b911bd",
           "name": "تشكن باربكيو",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8869,7 +8901,7 @@
           ]
         },
         {
-          "id": "it_4574b911bd",
+          "id": "it_cf2d37b54e",
           "name": "تشكن جريل",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 120,
@@ -8927,7 +8959,7 @@
           ]
         },
         {
-          "id": "it_cf2d37b54e",
+          "id": "it_14afbd7152",
           "name": "شيش طاووق",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -8985,7 +9017,7 @@
           ]
         },
         {
-          "id": "it_14afbd7152",
+          "id": "it_b5aeca4188",
           "name": "كوردن بلو",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 130,
@@ -9043,7 +9075,7 @@
           ]
         },
         {
-          "id": "it_b5aeca4188",
+          "id": "it_35698d310c",
           "name": "شاورما فراخ",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 120,
@@ -9101,7 +9133,7 @@
           ]
         },
         {
-          "id": "it_35698d310c",
+          "id": "it_0a1bcb096b",
           "name": "سوبر كرانشي",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 130,
@@ -9159,7 +9191,7 @@
           ]
         },
         {
-          "id": "it_0a1bcb096b",
+          "id": "it_5716bb373e",
           "name": "تشكن تشيز",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -9217,7 +9249,7 @@
           ]
         },
         {
-          "id": "it_5716bb373e",
+          "id": "it_8867201a5b",
           "name": "تكساس",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 125,
@@ -9275,7 +9307,7 @@
           ]
         },
         {
-          "id": "it_8867201a5b",
+          "id": "it_952034c563",
           "name": "ماكس",
           "cat": "قسم الفراخ - Chicken Crepe",
           "originalPrice": 130,
@@ -9333,7 +9365,7 @@
           ]
         },
         {
-          "id": "it_952034c563",
+          "id": "it_6c339a3e0c",
           "name": "كريب ذكي",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 150,
@@ -9387,7 +9419,7 @@
           ]
         },
         {
-          "id": "it_6c339a3e0c",
+          "id": "it_bd4d0fbb68",
           "name": "كريب الكارفين",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 150,
@@ -9441,7 +9473,7 @@
           ]
         },
         {
-          "id": "it_bd4d0fbb68",
+          "id": "it_281dbabf4f",
           "name": "كريب كيري",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 140,
@@ -9495,7 +9527,7 @@
           ]
         },
         {
-          "id": "it_281dbabf4f",
+          "id": "it_ca1c7d702f",
           "name": "سوبر تشكن",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 150,
@@ -9549,7 +9581,7 @@
           ]
         },
         {
-          "id": "it_ca1c7d702f",
+          "id": "it_90252062ba",
           "name": "جوستو",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 130,
@@ -9603,7 +9635,7 @@
           ]
         },
         {
-          "id": "it_90252062ba",
+          "id": "it_72017b023f",
           "name": "هوت استربس",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -9657,7 +9689,7 @@
           ]
         },
         {
-          "id": "it_72017b023f",
+          "id": "it_9e85b1c93c",
           "name": "سوبر سوبريم",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -9711,7 +9743,7 @@
           ]
         },
         {
-          "id": "it_9e85b1c93c",
+          "id": "it_999762606e",
           "name": "اسكينر",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 130,
@@ -9765,7 +9797,7 @@
           ]
         },
         {
-          "id": "it_999762606e",
+          "id": "it_e5b6bbf21d",
           "name": "بوشنكي",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 140,
@@ -9819,7 +9851,7 @@
           ]
         },
         {
-          "id": "it_e5b6bbf21d",
+          "id": "it_eddf2f9a14",
           "name": "ميجو",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -9873,7 +9905,7 @@
           ]
         },
         {
-          "id": "it_eddf2f9a14",
+          "id": "it_f1a2ff2968",
           "name": "استرنبولي",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 130,
@@ -9927,7 +9959,7 @@
           ]
         },
         {
-          "id": "it_f1a2ff2968",
+          "id": "it_e015dafa13",
           "name": "كريب حمدي",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -9981,7 +10013,7 @@
           ]
         },
         {
-          "id": "it_e015dafa13",
+          "id": "it_a100b3ea6c",
           "name": "سوبر جوستو",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 150,
@@ -10035,7 +10067,7 @@
           ]
         },
         {
-          "id": "it_a100b3ea6c",
+          "id": "it_9408e96797",
           "name": "ديناميت",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 130,
@@ -10089,7 +10121,7 @@
           ]
         },
         {
-          "id": "it_9408e96797",
+          "id": "it_a1981b9b4e",
           "name": "الأكيل",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 150,
@@ -10143,7 +10175,7 @@
           ]
         },
         {
-          "id": "it_a1981b9b4e",
+          "id": "it_fd0897ef60",
           "name": "السيف",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 140,
@@ -10197,7 +10229,7 @@
           ]
         },
         {
-          "id": "it_fd0897ef60",
+          "id": "it_5ba13e368d",
           "name": "غاغا",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -10251,7 +10283,7 @@
           ]
         },
         {
-          "id": "it_5ba13e368d",
+          "id": "it_1a05bf53b1",
           "name": "مكسيكو",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -10305,7 +10337,7 @@
           ]
         },
         {
-          "id": "it_1a05bf53b1",
+          "id": "it_4756eed9fd",
           "name": "هوت شيش",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -10359,7 +10391,7 @@
           ]
         },
         {
-          "id": "it_4756eed9fd",
+          "id": "it_3bf21fcd80",
           "name": "مكسيكان",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -10413,7 +10445,7 @@
           ]
         },
         {
-          "id": "it_3bf21fcd80",
+          "id": "it_33235e488a",
           "name": "لنجويني",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -10467,7 +10499,7 @@
           ]
         },
         {
-          "id": "it_33235e488a",
+          "id": "it_d4fa372d66",
           "name": "ساب مارين",
           "cat": "قسم الميكسات - Mix Crepe",
           "originalPrice": 125,
@@ -10525,7 +10557,7 @@
           ]
         },
         {
-          "id": "it_d4fa372d66",
+          "id": "it_9419924503",
           "name": "ميمي تشيز",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10579,7 +10611,7 @@
           ]
         },
         {
-          "id": "it_9419924503",
+          "id": "it_2021a61427",
           "name": "بودي تشيز",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10633,7 +10665,7 @@
           ]
         },
         {
-          "id": "it_2021a61427",
+          "id": "it_bb6f2cdc1b",
           "name": "تشيز بلو",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10687,7 +10719,7 @@
           ]
         },
         {
-          "id": "it_bb6f2cdc1b",
+          "id": "it_e97609549e",
           "name": "إسلام",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10741,7 +10773,7 @@
           ]
         },
         {
-          "id": "it_e97609549e",
+          "id": "it_c78cba5924",
           "name": "جرانجو",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10795,7 +10827,7 @@
           ]
         },
         {
-          "id": "it_c78cba5924",
+          "id": "it_1850107dbf",
           "name": "خلطبيطة",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10849,7 +10881,7 @@
           ]
         },
         {
-          "id": "it_1850107dbf",
+          "id": "it_afaf21d78f",
           "name": "كريب رومي",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10903,7 +10935,7 @@
           ]
         },
         {
-          "id": "it_afaf21d78f",
+          "id": "it_21471b5539",
           "name": "كريب موتزاريلا",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -10957,7 +10989,7 @@
           ]
         },
         {
-          "id": "it_21471b5539",
+          "id": "it_84bb7d7f42",
           "name": "كريب ميكس جبن",
           "cat": "قسم كريب الجبن - Cheese Crepe",
           "originalPrice": 110,
@@ -11011,7 +11043,7 @@
           ]
         },
         {
-          "id": "it_84bb7d7f42",
+          "id": "it_5c36551201",
           "name": "فارم سوري",
           "cat": "قسم السوري - Syrian",
           "originalPrice": 50,
@@ -11065,7 +11097,7 @@
           ]
         },
         {
-          "id": "it_5c36551201",
+          "id": "it_318f016dc1",
           "name": "بانيه كوكي سوري",
           "cat": "قسم السوري - Syrian",
           "originalPrice": 65,
@@ -11119,7 +11151,7 @@
           ]
         },
         {
-          "id": "it_318f016dc1",
+          "id": "it_5e1b923f5e",
           "name": "شاورما فراخ سوري",
           "cat": "قسم السوري - Syrian",
           "originalPrice": 85,
@@ -11173,7 +11205,7 @@
           ]
         },
         {
-          "id": "it_5e1b923f5e",
+          "id": "it_e0abf44838",
           "name": "تشكن رول سوري",
           "cat": "قسم السوري - Syrian",
           "originalPrice": 85,
@@ -11227,7 +11259,7 @@
           ]
         },
         {
-          "id": "it_e0abf44838",
+          "id": "it_8ffa332cbb",
           "name": "استربس سوري",
           "cat": "قسم السوري - Syrian",
           "originalPrice": 85,
@@ -11281,7 +11313,7 @@
           ]
         },
         {
-          "id": "it_8ffa332cbb",
+          "id": "it_1d86481b12",
           "name": "شيتوس سوري",
           "cat": "قسم السوري - Syrian",
           "originalPrice": 100,
@@ -11335,7 +11367,7 @@
           ]
         },
         {
-          "id": "it_1d86481b12",
+          "id": "it_ee12d16256",
           "name": "باكت بطاطس",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 40,
@@ -11389,7 +11421,7 @@
           ]
         },
         {
-          "id": "it_ee12d16256",
+          "id": "it_e41d9a6149",
           "name": "بطاطس جبن",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 65,
@@ -11443,7 +11475,7 @@
           ]
         },
         {
-          "id": "it_e41d9a6149",
+          "id": "it_ad2a0abfb2",
           "name": "فارم فريتس",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 70,
@@ -11497,7 +11529,7 @@
           ]
         },
         {
-          "id": "it_ad2a0abfb2",
+          "id": "it_61268869a8",
           "name": "هوت فرايز",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 75,
@@ -11551,7 +11583,7 @@
           ]
         },
         {
-          "id": "it_61268869a8",
+          "id": "it_7f53604b56",
           "name": "تشكن فرايز",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 75,
@@ -11605,7 +11637,7 @@
           ]
         },
         {
-          "id": "it_7f53604b56",
+          "id": "it_c9223370ea",
           "name": "فرايز هالبينو",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 75,
@@ -11659,7 +11691,7 @@
           ]
         },
         {
-          "id": "it_c9223370ea",
+          "id": "it_f9acd9c83b",
           "name": "بطاطس مشروم",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 75,
@@ -11713,7 +11745,7 @@
           ]
         },
         {
-          "id": "it_f9acd9c83b",
+          "id": "it_956e8e7239",
           "name": "جوستو فارم",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 85,
@@ -11767,7 +11799,7 @@
           ]
         },
         {
-          "id": "it_956e8e7239",
+          "id": "it_7e8df843fe",
           "name": "فارم رومي",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 85,
@@ -11821,7 +11853,7 @@
           ]
         },
         {
-          "id": "it_7e8df843fe",
+          "id": "it_a165a3f663",
           "name": "مشروم",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 100,
@@ -11875,7 +11907,7 @@
           ]
         },
         {
-          "id": "it_a165a3f663",
+          "id": "it_80aee39fb3",
           "name": "هوت مشروم",
           "cat": "قسم كريب البطاطس والبطاطس",
           "originalPrice": 110,
@@ -11929,7 +11961,7 @@
           ]
         },
         {
-          "id": "it_80aee39fb3",
+          "id": "it_db9ddae1f0",
           "name": "كرسبي كوكي (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 180,
@@ -11983,7 +12015,7 @@
           ]
         },
         {
-          "id": "it_db9ddae1f0",
+          "id": "it_e5ec478ef8",
           "name": "سوبر كرسبي (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 200,
@@ -12037,7 +12069,7 @@
           ]
         },
         {
-          "id": "it_e5ec478ef8",
+          "id": "it_81562fefda",
           "name": "شاورما فراخ (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12091,7 +12123,7 @@
           ]
         },
         {
-          "id": "it_81562fefda",
+          "id": "it_0aff83f23a",
           "name": "تشكن بيتزا (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12145,7 +12177,7 @@
           ]
         },
         {
-          "id": "it_0aff83f23a",
+          "id": "it_5e297ffc94",
           "name": "تشكن رانش (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12199,7 +12231,7 @@
           ]
         },
         {
-          "id": "it_5e297ffc94",
+          "id": "it_27fcd71ffa",
           "name": "سوبر كرانشي (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12253,7 +12285,7 @@
           ]
         },
         {
-          "id": "it_27fcd71ffa",
+          "id": "it_4b2dcdd0f3",
           "name": "تشكن باربكيو (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12307,7 +12339,7 @@
           ]
         },
         {
-          "id": "it_4b2dcdd0f3",
+          "id": "it_7265a0b606",
           "name": "بيتزا شيتوس (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12361,7 +12393,7 @@
           ]
         },
         {
-          "id": "it_7265a0b606",
+          "id": "it_68386cc4ed",
           "name": "ميكس لحوم (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12415,7 +12447,7 @@
           ]
         },
         {
-          "id": "it_68386cc4ed",
+          "id": "it_628f23ad79",
           "name": "ميكس فراخ (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12469,7 +12501,7 @@
           ]
         },
         {
-          "id": "it_628f23ad79",
+          "id": "it_c3951a2ec7",
           "name": "كاساديا (كريب بيتزا)",
           "cat": "قسم كريب البيتزا - Pizza Crepe",
           "originalPrice": 220,
@@ -12523,7 +12555,7 @@
           ]
         },
         {
-          "id": "it_c3951a2ec7",
+          "id": "it_ae4cf2a6e2",
           "name": "كريب نوتيلا",
           "cat": "قسم الوافل والحلو والمشروبات",
           "originalPrice": 50,
@@ -12544,7 +12576,7 @@
           "addons": []
         },
         {
-          "id": "it_ae4cf2a6e2",
+          "id": "it_76dd4e4001",
           "name": "كريب بنانا نوتيلا",
           "cat": "قسم الوافل والحلو والمشروبات",
           "originalPrice": 60,
@@ -12565,7 +12597,7 @@
           "addons": []
         },
         {
-          "id": "it_76dd4e4001",
+          "id": "it_b7f3d36861",
           "name": "كريب نوتيلا مكسرات",
           "cat": "قسم الوافل والحلو والمشروبات",
           "originalPrice": 100,
@@ -12586,7 +12618,7 @@
           "addons": []
         },
         {
-          "id": "it_b7f3d36861",
+          "id": "it_15a6399ec0",
           "name": "بيز نوتيلا وافل",
           "cat": "قسم الوافل والحلو والمشروبات",
           "originalPrice": 100,
@@ -12620,7 +12652,7 @@
           ]
         },
         {
-          "id": "it_15a6399ec0",
+          "id": "it_51c6ea14e3",
           "name": "إضافة موتزاريلا (Extra)",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 20,
@@ -12641,7 +12673,7 @@
           "addons": []
         },
         {
-          "id": "it_51c6ea14e3",
+          "id": "it_515abf9946",
           "name": "إضافة رومي (Extra)",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 20,
@@ -12662,7 +12694,7 @@
           "addons": []
         },
         {
-          "id": "it_515abf9946",
+          "id": "it_b10e33b8e7",
           "name": "إضافة شيدر (Extra)",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 20,
@@ -12683,7 +12715,7 @@
           "addons": []
         },
         {
-          "id": "it_b10e33b8e7",
+          "id": "it_f732ba165a",
           "name": "إضافة بطاطس (Extra)",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 20,
@@ -12704,7 +12736,7 @@
           "addons": []
         },
         {
-          "id": "it_f732ba165a",
+          "id": "it_e0fa300ae8",
           "name": "إضافة مشروم (Extra)",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 30,
@@ -12725,7 +12757,7 @@
           "addons": []
         },
         {
-          "id": "it_e0fa300ae8",
+          "id": "it_943aefc145",
           "name": "إضافة لحوم (Extra)",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 40,
@@ -12746,7 +12778,7 @@
           "addons": []
         },
         {
-          "id": "it_943aefc145",
+          "id": "it_72c6b1d7f3",
           "name": "إضافة فراخ (Extra)",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 40,
@@ -12767,7 +12799,7 @@
           "addons": []
         },
         {
-          "id": "it_72c6b1d7f3",
+          "id": "it_9cbb30bdec",
           "name": "إضافة لقمة",
           "cat": "إضافات جوستو - Extra",
           "originalPrice": 10,
@@ -12788,7 +12820,7 @@
           "addons": []
         },
         {
-          "id": "it_9cbb30bdec",
+          "id": "it_e517133b44",
           "name": "مياه معدنية",
           "cat": "المشروبات",
           "originalPrice": 10,
@@ -12809,7 +12841,7 @@
           "addons": []
         },
         {
-          "id": "it_e517133b44",
+          "id": "it_19d2e7ddd5",
           "name": "كانز مشروب غازي",
           "cat": "المشروبات",
           "originalPrice": 20,
@@ -12830,7 +12862,7 @@
           "addons": []
         },
         {
-          "id": "it_19d2e7ddd5",
+          "id": "it_a105741998",
           "name": "لتر كولا عائلي",
           "cat": "المشروبات",
           "originalPrice": 45,
@@ -27014,8 +27046,8 @@
       "lat": 30.5477,
       "lng": 31.2683,
       "discountPct": 0,
-      "discountBadge": "🔥 17 عروض رسمية من المطعم",
-      "realOffersCount": 17,
+      "discountBadge": "🔥 3 عروض رسمية من المطعم",
+      "realOffersCount": 3,
       "cashbackPct": 0,
       "prepMinutes": 0,
       "rating": 4.8,
@@ -27029,14 +27061,14 @@
       "items": [
         {
           "id": "it_23abca33b5",
-          "name": "فراخ بانية مجمدة كازيون (عرض الويك إند 10–14 ديسمبر)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 189.95,
-          "price": 189.95,
+          "name": "صن شاين تونة مفتتة 185 جم (عرض اليوم الواحد 20 ديسمبر)",
+          "cat": "عروض كازيون النشطة اليوم",
+          "originalPrice": 41.95,
+          "price": 41.95,
           "discountPct": 0,
           "isRealOffer": true,
-          "img": "img/frozen_pane.jpg",
-          "descr": "بدلاً من 279.95 ج (-32%) — عرض الويك إند الساري من 10 حتى 14 ديسمبر",
+          "img": "img/prod_canned.jpg",
+          "descr": "عرض اليوم الواحد الأحد 20 ديسمبر 2026 وحتى نفاذ الكمية",
           "available": true,
           "popular": true,
           "isPlaceholder": false,
@@ -27044,14 +27076,14 @@
         },
         {
           "id": "it_d920c38103",
-          "name": "مولفيكس حفاضات أطفال توفير (عرض اليوم الواحد 10 ديسمبر)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 429,
-          "price": 429,
+          "name": "زيت خليط الممتاز أو هدية 1 لتر (عرض اليوم الواحد 20 ديسمبر)",
+          "cat": "عروض كازيون النشطة اليوم",
+          "originalPrice": 91.95,
+          "price": 91.95,
           "discountPct": 0,
           "isRealOffer": true,
-          "img": "img/bro_tawfeer.jpg",
-          "descr": "بدلاً من 569.95 ج (-25%) — عرض الخميس 10 ديسمبر حتى نفاذ الكمية",
+          "img": "img/prod_oil.jpg",
+          "descr": "بدلاً من 97.95 ج — عرض اليوم الواحد الأحد 20 ديسمبر 2026",
           "available": true,
           "popular": true,
           "isPlaceholder": false,
@@ -27059,14 +27091,14 @@
         },
         {
           "id": "it_00d531ec0e",
-          "name": "بسكويت / بونبوني (عرض الويك إند 10–14 ديسمبر)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 49.95,
-          "price": 49.95,
+          "name": "أوكسي مسحوق أوتوماتيك أنواع مختلفة 8 كجم (عرض 20 ديسمبر)",
+          "cat": "عروض كازيون النشطة اليوم",
+          "originalPrice": 448.95,
+          "price": 448.95,
           "discountPct": 0,
           "isRealOffer": true,
-          "img": "img/prod_biscuits.jpg",
-          "descr": "بدلاً من 57.00 ج (-12%) — عرض الويك إند بالفرع",
+          "img": "img/grocery_clean.jpg",
+          "descr": "بدلاً من 519.95 ج — عرض اليوم الواحد الأحد 20 ديسمبر 2026",
           "available": true,
           "popular": true,
           "isPlaceholder": false,
@@ -27074,14 +27106,14 @@
         },
         {
           "id": "it_ed0674e14a",
-          "name": "مكرونة الضحى 400 جم + هاينز كاتشب 285 جم (عرض الويك إند)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 54.95,
-          "price": 54.95,
+          "name": "فراخ بانية مجمدة كازيون",
+          "cat": "مجمدات وبروتين",
+          "originalPrice": 189.95,
+          "price": 189.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_pasta_aldoha.jpg",
-          "descr": "ضمن عروض الويك إند من 10 حتى 14 ديسمبر 2026",
+          "isRealOffer": false,
+          "img": "img/frozen_pane.jpg",
+          "descr": "عبوة توفير مجمدة متاحة بالفرع",
           "available": true,
           "popular": true,
           "isPlaceholder": false,
@@ -27089,14 +27121,14 @@
         },
         {
           "id": "it_dd29b55e6c",
-          "name": "حلو الشام خليط بسبوسة 380 جم (عرض الويك إند)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 32.95,
-          "price": 32.95,
+          "name": "مولفيكس حفاضات أطفال توفير",
+          "cat": "منتجات العائلة والعناية",
+          "originalPrice": 429,
+          "price": 429,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_basbousa_mix.jpg",
-          "descr": "ضمن عروض الويك إند السارية حتى 14 ديسمبر 2026",
+          "isRealOffer": false,
+          "img": "img/bro_tawfeer.jpg",
+          "descr": "عبوة التوفير العائلية",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27104,14 +27136,14 @@
         },
         {
           "id": "it_bd6944454e",
-          "name": "لامار لبن كامل / خالي الدسم 1 لتر (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 47.95,
-          "price": 47.95,
+          "name": "بسكويت / بونبوني عائلي",
+          "cat": "المشروبات والسناكس",
+          "originalPrice": 49.95,
+          "price": 49.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_milk.jpg",
-          "descr": "بدلاً من 53.50 ج — عرض المجلة الساري حتى 14 ديسمبر",
+          "isRealOffer": false,
+          "img": "img/prod_biscuits.jpg",
+          "descr": "عبوة بسكويت / حلوى اقتصادية بالفرع",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27119,14 +27151,14 @@
         },
         {
           "id": "it_df4939835c",
-          "name": "جنتي جبنة فيتا 500 جم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 39.95,
-          "price": 39.95,
+          "name": "مكرونة الضحى 400 جم + هاينز كاتشب 285 جم",
+          "cat": "البقالة الأساسية",
+          "originalPrice": 54.95,
+          "price": 54.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_cheese.jpg",
-          "descr": "بدلاً من 42.95 ج — عرض ساري في الفرع",
+          "isRealOffer": false,
+          "img": "img/prod_pasta_aldoha.jpg",
+          "descr": "ثنائي المكرونة والكاتشب بالفرع",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27134,14 +27166,14 @@
         },
         {
           "id": "it_597ec2d9a2",
-          "name": "ديري جبنة مثلثات 16 قطعة (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 33.95,
-          "price": 33.95,
+          "name": "حلو الشام خليط بسبوسة 380 جم",
+          "cat": "البقالة الأساسية",
+          "originalPrice": 32.95,
+          "price": 32.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_cheese.jpg",
-          "descr": "جبنة مثلثات عائلية بسعر العرض",
+          "isRealOffer": false,
+          "img": "img/prod_basbousa_mix.jpg",
+          "descr": "خليط بسبوسة جاهز للتحضير",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27149,14 +27181,14 @@
         },
         {
           "id": "it_36ea7aa30a",
-          "name": "إيطاليانو جبنة موتزاريلا مبشورة 800 جم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 128.95,
-          "price": 128.95,
+          "name": "لامار لبن كامل / خالي الدسم 1 لتر",
+          "cat": "الألبان والأجبان",
+          "originalPrice": 47.95,
+          "price": 47.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_mozzarella.jpg",
-          "descr": "بدلاً من 141.95 ج — للبيتزا والمكرونة",
+          "isRealOffer": false,
+          "img": "img/prod_milk.jpg",
+          "descr": "لبن لامار طبيعي 1 لتر",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27164,14 +27196,14 @@
         },
         {
           "id": "it_cdee157bcc",
-          "name": "صفين زيت خليط للطبخ والقلي 1 لتر (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 84.75,
-          "price": 84.75,
+          "name": "جنتي جبنة فيتا 500 جم",
+          "cat": "الألبان والأجبان",
+          "originalPrice": 39.95,
+          "price": 39.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_oil.jpg",
-          "descr": "زجاجة 1 لتر صافي بسعر العرض",
+          "isRealOffer": false,
+          "img": "img/prod_cheese.jpg",
+          "descr": "جبنة فيتا طازجة 500 جم",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27179,12 +27211,57 @@
         },
         {
           "id": "it_ee982b9fd3",
-          "name": "الأطيب سكر أبيض ناعم 1 كجم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
+          "name": "ديري جبنة مثلثات 16 قطعة",
+          "cat": "الألبان والأجبان",
+          "originalPrice": 33.95,
+          "price": 33.95,
+          "discountPct": 0,
+          "isRealOffer": false,
+          "img": "img/prod_cheese.jpg",
+          "descr": "جبنة مثلثات عائلية",
+          "available": true,
+          "popular": false,
+          "isPlaceholder": false,
+          "addons": []
+        },
+        {
+          "id": "it_d3e1192b9a",
+          "name": "إيطاليانو جبنة موتزاريلا مبشورة 800 جم",
+          "cat": "الألبان والأجبان",
+          "originalPrice": 128.95,
+          "price": 128.95,
+          "discountPct": 0,
+          "isRealOffer": false,
+          "img": "img/prod_mozzarella.jpg",
+          "descr": "للبيتزا والمكرونة 800 جم",
+          "available": true,
+          "popular": false,
+          "isPlaceholder": false,
+          "addons": []
+        },
+        {
+          "id": "it_3be600ca14",
+          "name": "صفين زيت خليط للطبخ والقلي 1 لتر",
+          "cat": "البقالة الأساسية",
+          "originalPrice": 84.75,
+          "price": 84.75,
+          "discountPct": 0,
+          "isRealOffer": false,
+          "img": "img/prod_oil.jpg",
+          "descr": "زجاجة 1 لتر صافي",
+          "available": true,
+          "popular": false,
+          "isPlaceholder": false,
+          "addons": []
+        },
+        {
+          "id": "it_98f6c11b1f",
+          "name": "الأطيب سكر أبيض ناعم 1 كجم",
+          "cat": "البقالة الأساسية",
           "originalPrice": 27.5,
           "price": 27.5,
           "discountPct": 0,
-          "isRealOffer": true,
+          "isRealOffer": false,
           "img": "img/prod_sugar.jpg",
           "descr": "كيس 1 كيلو بسعر التوفير",
           "available": true,
@@ -27193,60 +27270,15 @@
           "addons": []
         },
         {
-          "id": "it_d3e1192b9a",
-          "name": "دريا أرز ذهبي طويل الحبة 1 كجم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
+          "id": "it_ad11ea739d",
+          "name": "دريا أرز ذهبي طويل الحبة 1 كجم",
+          "cat": "البقالة الأساسية",
           "originalPrice": 89.95,
           "price": 89.95,
           "discountPct": 0,
-          "isRealOffer": true,
+          "isRealOffer": false,
           "img": "img/prod_rice.jpg",
-          "descr": "بدلاً من 99.95 ج — أرز فاخر للكبسة والمشويات",
-          "available": true,
-          "popular": false,
-          "isPlaceholder": false,
-          "addons": []
-        },
-        {
-          "id": "it_3be600ca14",
-          "name": "بيكي بيكر دقيق لجميع الاستخدامات 1 كجم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 24.95,
-          "price": 24.95,
-          "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/prod_flour.jpg",
-          "descr": "بدلاً من 27.75 ج — دقيق أبيض فاخر",
-          "available": true,
-          "popular": false,
-          "isPlaceholder": false,
-          "addons": []
-        },
-        {
-          "id": "it_98f6c11b1f",
-          "name": "شهد دجاج ناجتس مجمد 400 جم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 104.95,
-          "price": 104.95,
-          "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/frozen_pane.jpg",
-          "descr": "بدلاً من 169.95 ج — ناجتس دجاج متبل",
-          "available": true,
-          "popular": false,
-          "isPlaceholder": false,
-          "addons": []
-        },
-        {
-          "id": "it_ad11ea739d",
-          "name": "كوكى دبوس الدجاج المقرمش 700 جم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 174.95,
-          "price": 174.95,
-          "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/frozen_pane.jpg",
-          "descr": "بدلاً من 199.95 ج — دبابيس كرانشي",
+          "descr": "أرز فاخر للكبسة والمشويات",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27254,14 +27286,14 @@
         },
         {
           "id": "it_a782b0e20e",
-          "name": "حلواني بيف برجر مجمد 1 كجم (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 269.95,
-          "price": 269.95,
+          "name": "بيكي بيكر دقيق لجميع الاستخدامات 1 كجم",
+          "cat": "البقالة الأساسية",
+          "originalPrice": 24.95,
+          "price": 24.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/frozen_kofta_burger.jpg",
-          "descr": "بدلاً من 309.95 ج — برجر لحم بقري 1 كيلو",
+          "isRealOffer": false,
+          "img": "img/prod_flour.jpg",
+          "descr": "دقيق أبيض فاخر 1 كجم",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27269,14 +27301,14 @@
         },
         {
           "id": "it_c1acb4c9df",
-          "name": "باهي مسحوق غسيل أوتوماتيك 8 + 1 كجم هدية (عرض المجلة)",
-          "cat": "عروض كازيون الأسبوعية",
-          "originalPrice": 424.95,
-          "price": 424.95,
+          "name": "شهد دجاج ناجتس مجمد 400 جم",
+          "cat": "مجمدات وبروتين",
+          "originalPrice": 104.95,
+          "price": 104.95,
           "discountPct": 0,
-          "isRealOffer": true,
-          "img": "img/grocery_clean.jpg",
-          "descr": "بدلاً من 488.00 ج — شيكارة التوفير العائلية 9 كيلو",
+          "isRealOffer": false,
+          "img": "img/frozen_pane.jpg",
+          "descr": "ناجتس دجاج متبل 400 جم",
           "available": true,
           "popular": false,
           "isPlaceholder": false,
@@ -27284,6 +27316,51 @@
         },
         {
           "id": "it_ff0826c423",
+          "name": "كوكى دبوس الدجاج المقرمش 700 جم",
+          "cat": "مجمدات وبروتين",
+          "originalPrice": 174.95,
+          "price": 174.95,
+          "discountPct": 0,
+          "isRealOffer": false,
+          "img": "img/frozen_pane.jpg",
+          "descr": "دبابيس كرانشي 700 جم",
+          "available": true,
+          "popular": false,
+          "isPlaceholder": false,
+          "addons": []
+        },
+        {
+          "id": "it_c955971367",
+          "name": "حلواني بيف برجر مجمد 1 كجم",
+          "cat": "مجمدات وبروتين",
+          "originalPrice": 269.95,
+          "price": 269.95,
+          "discountPct": 0,
+          "isRealOffer": false,
+          "img": "img/frozen_kofta_burger.jpg",
+          "descr": "برجر لحم بقري 1 كيلو",
+          "available": true,
+          "popular": false,
+          "isPlaceholder": false,
+          "addons": []
+        },
+        {
+          "id": "it_816d6a9019",
+          "name": "باهي مسحوق غسيل أوتوماتيك 8 + 1 كجم هدية",
+          "cat": "منتجات العائلة والعناية",
+          "originalPrice": 424.95,
+          "price": 424.95,
+          "discountPct": 0,
+          "isRealOffer": false,
+          "img": "img/grocery_clean.jpg",
+          "descr": "شيكارة التوفير العائلية 9 كيلو",
+          "available": true,
+          "popular": false,
+          "isPlaceholder": false,
+          "addons": []
+        },
+        {
+          "id": "it_d3236658b7",
           "name": "لبن جهينة / المراعي كامل الدسم 1 لتر",
           "cat": "الألبان والأجبان",
           "originalPrice": 49.95,
@@ -27298,7 +27375,7 @@
           "addons": []
         },
         {
-          "id": "it_c955971367",
+          "id": "it_f132fa6385",
           "name": "جبنة عبور لاند / دومتي بلس 500 جم (أصناف)",
           "cat": "الألبان والأجبان",
           "originalPrice": 46,
@@ -27313,7 +27390,7 @@
           "addons": []
         },
         {
-          "id": "it_816d6a9019",
+          "id": "it_8fa9d51e09",
           "name": "جبنة رومي بطارخ قديمة 250 جم",
           "cat": "الألبان والأجبان",
           "originalPrice": 82,
@@ -27328,7 +27405,7 @@
           "addons": []
         },
         {
-          "id": "it_d3236658b7",
+          "id": "it_10afea51f6",
           "name": "زبادي طبيعي جهينة / دانون (6 علب توفير)",
           "cat": "الألبان والأجبان",
           "originalPrice": 45,
@@ -27343,7 +27420,7 @@
           "addons": []
         },
         {
-          "id": "it_f132fa6385",
+          "id": "it_257312c692",
           "name": "كرتونة بيض مزارع أبيض / أحمر (30 بيضة)",
           "cat": "الألبان والأجبان",
           "originalPrice": 162,
@@ -27358,7 +27435,7 @@
           "addons": []
         },
         {
-          "id": "it_8fa9d51e09",
+          "id": "it_0492721851",
           "name": "أرز مصري الساعاتي / الضحى 1 كجم",
           "cat": "البقالة الأساسية",
           "originalPrice": 36,
@@ -27373,7 +27450,7 @@
           "addons": []
         },
         {
-          "id": "it_10afea51f6",
+          "id": "it_9ff5bfe8ef",
           "name": "زيت ذرة كريستال / عافية 1.6 لتر",
           "cat": "البقالة الأساسية",
           "originalPrice": 185,
@@ -27388,7 +27465,7 @@
           "addons": []
         },
         {
-          "id": "it_257312c692",
+          "id": "it_67b6051187",
           "name": "سمن نباتي روابي / جنة أصفر وأبيض 1.5 كجم",
           "cat": "البقالة الأساسية",
           "originalPrice": 179.95,
@@ -27403,7 +27480,7 @@
           "addons": []
         },
         {
-          "id": "it_0492721851",
+          "id": "it_161fec3edd",
           "name": "مكرونة الملكة / إيطاليانو 400 جم (جميع الأشكال)",
           "cat": "البقالة الأساسية",
           "originalPrice": 25.95,
@@ -27418,7 +27495,7 @@
           "addons": []
         },
         {
-          "id": "it_9ff5bfe8ef",
+          "id": "it_8e5e09e292",
           "name": "صلصة طماطم هاينز / هارفست 300 جم",
           "cat": "البقالة الأساسية",
           "originalPrice": 26,
@@ -27433,7 +27510,7 @@
           "addons": []
         },
         {
-          "id": "it_67b6051187",
+          "id": "it_26ec2c4b46",
           "name": "فول مدمس هارفست / حدائق كاليفورنيا 400 جم",
           "cat": "البقالة الأساسية",
           "originalPrice": 24,
@@ -27448,7 +27525,7 @@
           "addons": []
         },
         {
-          "id": "it_161fec3edd",
+          "id": "it_29d45ea6d5",
           "name": "تونة قطعة واحدة صافي 185 جم",
           "cat": "البقالة الأساسية",
           "originalPrice": 58,
@@ -27463,7 +27540,7 @@
           "addons": []
         },
         {
-          "id": "it_8e5e09e292",
+          "id": "it_c34c56e53a",
           "name": "حلاوة طحينية الرشيدي الميزان / البوادي 500 جم",
           "cat": "الحلاوة والمربى والمخبوزات",
           "originalPrice": 69,
@@ -27478,7 +27555,7 @@
           "addons": []
         },
         {
-          "id": "it_26ec2c4b46",
+          "id": "it_25b82ffb5e",
           "name": "عسل أسود البوادي / إمتنان فاخر 500 جم",
           "cat": "الحلاوة والمربى والمخبوزات",
           "originalPrice": 47,
@@ -27493,7 +27570,7 @@
           "addons": []
         },
         {
-          "id": "it_29d45ea6d5",
+          "id": "it_17d48038a2",
           "name": "مربى فيتراك فراولة / مشمش / تين 430 جم",
           "cat": "الحلاوة والمربى والمخبوزات",
           "originalPrice": 44,
@@ -27508,7 +27585,7 @@
           "addons": []
         },
         {
-          "id": "it_c34c56e53a",
+          "id": "it_ceebc49cde",
           "name": "لانشون بقري / فراخ حلواني (ربع كيلو)",
           "cat": "الحلاوة والمربى والمخبوزات",
           "originalPrice": 54,
@@ -27523,7 +27600,7 @@
           "addons": []
         },
         {
-          "id": "it_25b82ffb5e",
+          "id": "it_02b9a4c440",
           "name": "عيش توست أبيض / أسمر ريتش بيك",
           "cat": "الحلاوة والمربى والمخبوزات",
           "originalPrice": 32,
@@ -27538,7 +27615,7 @@
           "addons": []
         },
         {
-          "id": "it_17d48038a2",
+          "id": "it_d189bb9e28",
           "name": "شاي ليبتون الأصفر / العروسة ناعم 250 جم",
           "cat": "المشروبات والشاي",
           "originalPrice": 69.95,
@@ -27553,7 +27630,7 @@
           "addons": []
         },
         {
-          "id": "it_ceebc49cde",
+          "id": "it_2ea9752f30",
           "name": "بن شاهين / عبد المعبود محوج فاتح 200 جم",
           "cat": "المشروبات والشاي",
           "originalPrice": 184.95,
@@ -27568,7 +27645,7 @@
           "addons": []
         },
         {
-          "id": "it_02b9a4c440",
+          "id": "it_663f0ae029",
           "name": "نسكافيه كلاسيك / جولد برطمان 95 جم",
           "cat": "المشروبات والشاي",
           "originalPrice": 175,
@@ -27583,7 +27660,7 @@
           "addons": []
         },
         {
-          "id": "it_d189bb9e28",
+          "id": "it_03ae7c0a6e",
           "name": "عصير جهينة بيور / بيتي 1 لتر",
           "cat": "المشروبات والشاي",
           "originalPrice": 42,
@@ -27598,7 +27675,7 @@
           "addons": []
         },
         {
-          "id": "it_2ea9752f30",
+          "id": "it_177773e9a7",
           "name": "لتر كولا / سبرايت / بيبسي / فانتا",
           "cat": "المشروبات والشاي",
           "originalPrice": 38,
@@ -27613,7 +27690,7 @@
           "addons": []
         },
         {
-          "id": "it_663f0ae029",
+          "id": "it_cefb1297b6",
           "name": "إيلانو مياه معدنية كرتونة (20 زجاجة 600 مل)",
           "cat": "المشروبات والشاي",
           "originalPrice": 102.95,
@@ -27628,7 +27705,7 @@
           "addons": []
         },
         {
-          "id": "it_03ae7c0a6e",
+          "id": "it_705d94a91e",
           "name": "شيبسي / تايجر / ويندوز عائلي",
           "cat": "السناكس والبسكويت",
           "originalPrice": 20,
@@ -27643,7 +27720,7 @@
           "addons": []
         },
         {
-          "id": "it_177773e9a7",
+          "id": "it_0f84568486",
           "name": "بسكويت لوكس / أهلاوي / ويفر لمبادا (علبة 12 قطعة)",
           "cat": "السناكس والبسكويت",
           "originalPrice": 52,
@@ -27658,7 +27735,7 @@
           "addons": []
         },
         {
-          "id": "it_cefb1297b6",
+          "id": "it_f9ace87593",
           "name": "شوكولاتة جلاكسي / كادبوري / مورو (باكت)",
           "cat": "السناكس والبسكويت",
           "originalPrice": 45,
@@ -27673,7 +27750,7 @@
           "addons": []
         },
         {
-          "id": "it_705d94a91e",
+          "id": "it_b78f347d56",
           "name": "سائل غسيل أطباق بريل / فيري 1 لتر",
           "cat": "المنظفات والعناية",
           "originalPrice": 48,
@@ -27688,7 +27765,7 @@
           "addons": []
         },
         {
-          "id": "it_0f84568486",
+          "id": "it_d8a4fe54ff",
           "name": "كلوركس أبيض / ألوان 1 لتر",
           "cat": "المنظفات والعناية",
           "originalPrice": 42,
@@ -27703,7 +27780,7 @@
           "addons": []
         },
         {
-          "id": "it_f9ace87593",
+          "id": "it_a996bbe6fe",
           "name": "مناديل فاين / زينة 550 منديل (عبوة 3 علب)",
           "cat": "المنظفات والعناية",
           "originalPrice": 85,
@@ -34235,7 +34312,7 @@
       "mediaType": "video",
       "title": "فرسان الشام كفر شكر — المنيو المطبوع المحدث (نوفمبر 2026)",
       "cta": "تصفح منيو الشاورما",
-      "expiresAt": 1797793480813
+      "expiresAt": 1797861426635
     },
     {
       "id": "st_2",
@@ -34246,7 +34323,7 @@
       "mediaType": "video",
       "title": "مطعم ياقوت كفر شكر — برجر على الفحم وعرائس لحمة وبيتزا",
       "cta": "اطلب من ياقوت",
-      "expiresAt": 1797793480813
+      "expiresAt": 1797861426635
     },
     {
       "id": "st_3",
@@ -34257,7 +34334,7 @@
       "mediaType": "video",
       "title": "بروستاكي كفر شكر — العروض الرسمية الدائمة (من 100 ج)",
       "cta": "عرض المنيو الرسمي",
-      "expiresAt": 1797793480813
+      "expiresAt": 1797861426635
     },
     {
       "id": "st_4",
@@ -34268,7 +34345,7 @@
       "mediaType": "video",
       "title": "فواز السوري — شاورما وعربي مقطع وفتات وبيتزا",
       "cta": "اطلب من فواز السوري",
-      "expiresAt": 1797793480813
+      "expiresAt": 1797861426635
     },
     {
       "id": "st_5",
@@ -34279,7 +34356,7 @@
       "mediaType": "video",
       "title": "كشري وصاية — كشري وطواجن الفرن وحواوشي وأرز باللبن",
       "cta": "اطلب كشري وطواجن",
-      "expiresAt": 1797793480813
+      "expiresAt": 1797861426635
     },
     {
       "id": "st_6",
@@ -34290,7 +34367,7 @@
       "mediaType": "video",
       "title": "بروستاكي لايت — عروض الافتتاح 2026 والوجبات الهيلثي",
       "cta": "عرض عروض لايت",
-      "expiresAt": 1797793480813
+      "expiresAt": 1797861426635
     },
     {
       "id": "st_7",
@@ -34301,10 +34378,46 @@
       "mediaType": "video",
       "title": "كازيون ماركت كفر شكر — عروض الويك إند (تصفح الأسعار)",
       "cta": "عرض الكتالوج والأسعار",
-      "expiresAt": 1797793480813
+      "expiresAt": 1797861426635
     }
   ],
   "fbOffers": [
+    {
+      "id": "fbo_gusto_18",
+      "storeId": "mx3ye5pghclo6h",
+      "storeName": "جوستو بنها (Gusto Banha)",
+      "pageHandle": "@justobanha",
+      "city": "بنها",
+      "title": "عرض +18 من جوستو بلص (كريب +18 + 1 استينج) — عرض رسمي نشط الآن",
+      "appPrice": 170,
+      "originalPrice": 170,
+      "badge": "🔥 عرض جوستو 19 ديسمبر",
+      "postedAgo": "نشط الآن"
+    },
+    {
+      "id": "fbo_kazyon_dec20",
+      "storeId": "kazyon_ks",
+      "storeName": "كازيون ماركت — كفر شكر",
+      "pageHandle": "@kazyonegypt",
+      "city": "كفر شكر",
+      "title": "عرض اليوم الواحد (الأحد 20 ديسمبر): تونة صن شاين 41.95 ج • زيت 1 لتر 91.95 ج • أوكسي 8 كجم 448.95 ج",
+      "appPrice": 41.95,
+      "originalPrice": 41.95,
+      "badge": "🛒 عرض 20 ديسمبر اليوم فقط",
+      "postedAgo": "اليوم 20 ديسمبر"
+    },
+    {
+      "id": "fbo_bro_branch2",
+      "storeId": "mx3ychntkag5o1",
+      "storeName": "بروستاكي (Prostaky) - كفر شكر",
+      "pageHandle": "@Broastaky",
+      "city": "كفر شكر",
+      "title": "احتفال افتتاح الفرع الثاني لبروستاكي في كفر شكر — وجبات الأرز والبروست تحت 170 ج",
+      "appPrice": 130,
+      "originalPrice": 130,
+      "badge": "🎉 فرع كفر شكر الثاني",
+      "postedAgo": "19 ديسمبر"
+    },
     {
       "id": "fbo_b_0",
       "storeId": "mx3ychntkag5o1",
@@ -34405,6 +34518,25 @@
   "flashDeals": [],
   "reels": [
     {
+      "id": "rl_flow_microbus",
+      "kind": "reel",
+      "reelType": "video",
+      "storeId": "mx3ychntkag5o1",
+      "title": "اركب مع ميكروباص أوردرك! 🚌🔥 كفر شكر وتصفا وبنها بسعر المطعم الرسمي وبدون زيادة",
+      "sourceUrl": "reels/ai_flow_microbus.mp4",
+      "fbReelUrl": "https://www.facebook.com/reel/1482535264070364",
+      "platform": "ai_flow",
+      "embedType": "video",
+      "poster": "reels/posters/ai_flow_microbus.jpg",
+      "highlightPrice": "تحديث v3.9.0 الفيروسي",
+      "webhookUrl": "",
+      "likes": 412,
+      "likedBy": [],
+      "views": 1850,
+      "comments": [],
+      "createdAt": 1797774926635
+    },
+    {
       "id": "rl_forsan_fb1",
       "kind": "reel",
       "reelType": "video",
@@ -34421,7 +34553,7 @@
       "likedBy": [],
       "views": 740,
       "comments": [],
-      "createdAt": 1797706580813
+      "createdAt": 1797774526635
     },
     {
       "id": "rl_orderak_movie",
@@ -34440,7 +34572,7 @@
       "likedBy": [],
       "views": 1250,
       "comments": [],
-      "createdAt": 1797706530813
+      "createdAt": 1797774476635
     },
     {
       "id": "rl_flow_burger",
@@ -34459,7 +34591,7 @@
       "likedBy": [],
       "views": 980,
       "comments": [],
-      "createdAt": 1797706430813
+      "createdAt": 1797774376635
     },
     {
       "id": "rl_yaqoot_1",
@@ -34478,7 +34610,7 @@
       "likedBy": [],
       "views": 690,
       "comments": [],
-      "createdAt": 1797706180813
+      "createdAt": 1797774126635
     },
     {
       "id": "rl_flow_morph",
@@ -34497,7 +34629,7 @@
       "likedBy": [],
       "views": 910,
       "comments": [],
-      "createdAt": 1797705980813
+      "createdAt": 1797773926635
     },
     {
       "id": "rl_bro_fb1",
@@ -34516,7 +34648,7 @@
       "likedBy": [],
       "views": 660,
       "comments": [],
-      "createdAt": 1797705780813
+      "createdAt": 1797773726635
     },
     {
       "id": "rl_flow_duo",
@@ -34535,7 +34667,7 @@
       "likedBy": [],
       "views": 870,
       "comments": [],
-      "createdAt": 1797705580813
+      "createdAt": 1797773526635
     },
     {
       "id": "rl_wasaya_fb1",
@@ -34554,7 +34686,7 @@
       "likedBy": [],
       "views": 720,
       "comments": [],
-      "createdAt": 1797705380813
+      "createdAt": 1797773326635
     },
     {
       "id": "rl_fawaz_fb1",
@@ -34573,7 +34705,7 @@
       "likedBy": [],
       "views": 560,
       "comments": [],
-      "createdAt": 1797704980813
+      "createdAt": 1797772926635
     },
     {
       "id": "rl_forsan_fb2",
@@ -34592,7 +34724,7 @@
       "likedBy": [],
       "views": 495,
       "comments": [],
-      "createdAt": 1797704580813
+      "createdAt": 1797772526635
     },
     {
       "id": "rl_bro_fb2",
@@ -34611,7 +34743,7 @@
       "likedBy": [],
       "views": 430,
       "comments": [],
-      "createdAt": 1797704180813
+      "createdAt": 1797772126635
     },
     {
       "id": "rl_wasaya_fb2",
@@ -34630,7 +34762,7 @@
       "likedBy": [],
       "views": 410,
       "comments": [],
-      "createdAt": 1797703780813
+      "createdAt": 1797771726635
     },
     {
       "id": "rl_forsan_fb3",
@@ -34649,7 +34781,7 @@
       "likedBy": [],
       "views": 390,
       "comments": [],
-      "createdAt": 1797703380813
+      "createdAt": 1797771326635
     },
     {
       "id": "rl_kaz_fb1",
@@ -34668,7 +34800,7 @@
       "likedBy": [],
       "views": 670,
       "comments": [],
-      "createdAt": 1797702980813
+      "createdAt": 1797770926635
     }
   ],
   "offers": [
@@ -34678,14 +34810,14 @@
       "title": "عروض بروستاكي كفر شكر الرسمية",
       "body": "العرض الأول (130 ج) • العرض الثاني (140 ج) • العرض الثالث (155 ج) • العرض الرابع (165 ج) — متاحة مباشرة في منيو بروستاكي.",
       "storeId": "mx3ychntkag5o1",
-      "created_at": 1797703480813
+      "created_at": 1797771426635
     },
     {
       "id": "nw_1",
       "kind": "news",
       "title": "أسعار المطاعم الرسمية 100% + توصيل مباشر عبر واتساب",
       "body": "تصفح المنيوهات الأصلية لمطاعم كفر شكر وتصفا وبنها بسعر المطعم الرسمي والدفع عند الاستلام.",
-      "created_at": 1797705280813
+      "created_at": 1797773226635
     }
   ],
   "reviews": []
