@@ -1,12 +1,12 @@
 {
-  "version": "3.9.0",
-  "updatedAt": 1797775027250,
-  "feedSig": "02f21e8788b3",
+  "version": "3.9.1",
+  "updatedAt": 1797790699109,
+  "feedSig": "be66feeaabd1",
   "mediaBaseUrl": "https://raw.githubusercontent.com/mahmoudzohry015-bot/al-fahd-superapp/main/public",
   "meta": {
-    "version": "3.9.0",
-    "latestApkVersion": "3.9.0",
-    "latestApkUrl": "https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.0/Orderak-v3.9.0.apk",
+    "version": "3.9.1",
+    "latestApkVersion": "3.9.1",
+    "latestApkUrl": "https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.1/Orderak-v3.9.1.apk",
     "theme": "classic",
     "mediaBaseUrl": "https://raw.githubusercontent.com/mahmoudzohry015-bot/al-fahd-superapp/main/public",
     "banners": [
@@ -19,9 +19,9 @@
         "theme": "light"
       }
     ],
-    "createdAt": 1797775026635,
-    "lastBackupAt": 1797775026635,
-    "feedSig": "02f21e8788b3",
+    "createdAt": 1797790698451,
+    "lastBackupAt": 1797790698451,
+    "feedSig": "be66feeaabd1",
     "bundledMedia": [
       "img/b_e69cbbbf-b2f9-4a97-9cd0-ee121b45095b.jpg",
       "img/b_f14d566d-5034-4782-a0f5-e0464cd52566.jpg",
@@ -81,6 +81,7 @@
       "img/coffee.jpg",
       "img/coleslaw_bowl.jpg",
       "img/courier.jpg",
+      "img/crepe_pizza.jpg",
       "img/crepe_savory.jpg",
       "img/crepe_shawarma.jpg",
       "img/dip_sides.jpg",
@@ -150,6 +151,7 @@
       "img/offer2.jpg",
       "img/om_ali.jpg",
       "img/onion_rings.jpg",
+      "img/orderak_download_qr.png",
       "img/pizza.jpg",
       "img/pizza_margherita.jpg",
       "img/pizza_pepperoni.jpg",
@@ -214,8 +216,6 @@
       "img/waffle.jpg",
       "img/yaqoot_arayes.jpg",
       "img/yaqoot_burger.jpg",
-      "reels/ai_flow_burger.mp4",
-      "reels/ai_flow_duo.mp4",
       "reels/ai_flow_microbus.mp4",
       "reels/ai_flow_morph.mp4",
       "reels/fb_bro_1.mp4",
@@ -228,7 +228,7 @@
       "reels/fb_wasaya_1.mp4",
       "reels/fb_wasaya_2.mp4",
       "reels/fb_yaqoot_1.mp4",
-      "reels/orderak_full_movie.mp4",
+      "reels/orderak_90s_mega_ad.mp4",
       "reels/posters/ai_flow_burger.jpg",
       "reels/posters/ai_flow_duo.jpg",
       "reels/posters/ai_flow_microbus.jpg",
@@ -243,6 +243,7 @@
       "reels/posters/fb_wasaya_1.jpg",
       "reels/posters/fb_wasaya_2.jpg",
       "reels/posters/fb_yaqoot_1.jpg",
+      "reels/posters/orderak_90s_mega_ad.jpg",
       "reels/posters/orderak_full_movie.jpg"
     ]
   },
@@ -34312,7 +34313,7 @@
       "mediaType": "video",
       "title": "فرسان الشام كفر شكر — المنيو المطبوع المحدث (نوفمبر 2026)",
       "cta": "تصفح منيو الشاورما",
-      "expiresAt": 1797861426635
+      "expiresAt": 1797877098451
     },
     {
       "id": "st_2",
@@ -34323,7 +34324,7 @@
       "mediaType": "video",
       "title": "مطعم ياقوت كفر شكر — برجر على الفحم وعرائس لحمة وبيتزا",
       "cta": "اطلب من ياقوت",
-      "expiresAt": 1797861426635
+      "expiresAt": 1797877098451
     },
     {
       "id": "st_3",
@@ -34334,7 +34335,7 @@
       "mediaType": "video",
       "title": "بروستاكي كفر شكر — العروض الرسمية الدائمة (من 100 ج)",
       "cta": "عرض المنيو الرسمي",
-      "expiresAt": 1797861426635
+      "expiresAt": 1797877098451
     },
     {
       "id": "st_4",
@@ -34345,7 +34346,7 @@
       "mediaType": "video",
       "title": "فواز السوري — شاورما وعربي مقطع وفتات وبيتزا",
       "cta": "اطلب من فواز السوري",
-      "expiresAt": 1797861426635
+      "expiresAt": 1797877098451
     },
     {
       "id": "st_5",
@@ -34356,7 +34357,7 @@
       "mediaType": "video",
       "title": "كشري وصاية — كشري وطواجن الفرن وحواوشي وأرز باللبن",
       "cta": "اطلب كشري وطواجن",
-      "expiresAt": 1797861426635
+      "expiresAt": 1797877098451
     },
     {
       "id": "st_6",
@@ -34367,7 +34368,7 @@
       "mediaType": "video",
       "title": "بروستاكي لايت — عروض الافتتاح 2026 والوجبات الهيلثي",
       "cta": "عرض عروض لايت",
-      "expiresAt": 1797861426635
+      "expiresAt": 1797877098451
     },
     {
       "id": "st_7",
@@ -34378,7 +34379,7 @@
       "mediaType": "video",
       "title": "كازيون ماركت كفر شكر — عروض الويك إند (تصفح الأسعار)",
       "cta": "عرض الكتالوج والأسعار",
-      "expiresAt": 1797861426635
+      "expiresAt": 1797877098451
     }
   ],
   "fbOffers": [
@@ -34518,6 +34519,25 @@
   "flashDeals": [],
   "reels": [
     {
+      "id": "rl_flow_mega_90s",
+      "kind": "reel",
+      "reelType": "video",
+      "storeId": "mx3ychntkag5o1",
+      "title": "🎬 الفيلم الإعلاني الكامل لميكروباص أوردرك (90 ثانية)! كل مطاعم وسوبر ماركت كفر شكر وبنها بسعر المطعم الرسمي 🚌🔥",
+      "sourceUrl": "reels/orderak_90s_mega_ad.mp4",
+      "fbReelUrl": "https://www.facebook.com/profile.php?id=61597954343156",
+      "platform": "ai_flow",
+      "embedType": "video",
+      "poster": "reels/posters/orderak_90s_mega_ad.jpg",
+      "highlightPrice": "تحديث v3.9.1 — الفيلم الإعلاني الكامل",
+      "webhookUrl": "",
+      "likes": 685,
+      "likedBy": [],
+      "views": 2940,
+      "comments": [],
+      "createdAt": 1797790648451
+    },
+    {
       "id": "rl_flow_microbus",
       "kind": "reel",
       "reelType": "video",
@@ -34534,7 +34554,7 @@
       "likedBy": [],
       "views": 1850,
       "comments": [],
-      "createdAt": 1797774926635
+      "createdAt": 1797790598451
     },
     {
       "id": "rl_forsan_fb1",
@@ -34553,7 +34573,7 @@
       "likedBy": [],
       "views": 740,
       "comments": [],
-      "createdAt": 1797774526635
+      "createdAt": 1797790198451
     },
     {
       "id": "rl_orderak_movie",
@@ -34572,7 +34592,7 @@
       "likedBy": [],
       "views": 1250,
       "comments": [],
-      "createdAt": 1797774476635
+      "createdAt": 1797790148451
     },
     {
       "id": "rl_flow_burger",
@@ -34591,7 +34611,7 @@
       "likedBy": [],
       "views": 980,
       "comments": [],
-      "createdAt": 1797774376635
+      "createdAt": 1797790048451
     },
     {
       "id": "rl_yaqoot_1",
@@ -34610,7 +34630,7 @@
       "likedBy": [],
       "views": 690,
       "comments": [],
-      "createdAt": 1797774126635
+      "createdAt": 1797789798451
     },
     {
       "id": "rl_flow_morph",
@@ -34629,7 +34649,7 @@
       "likedBy": [],
       "views": 910,
       "comments": [],
-      "createdAt": 1797773926635
+      "createdAt": 1797789598451
     },
     {
       "id": "rl_bro_fb1",
@@ -34648,7 +34668,7 @@
       "likedBy": [],
       "views": 660,
       "comments": [],
-      "createdAt": 1797773726635
+      "createdAt": 1797789398451
     },
     {
       "id": "rl_flow_duo",
@@ -34667,7 +34687,7 @@
       "likedBy": [],
       "views": 870,
       "comments": [],
-      "createdAt": 1797773526635
+      "createdAt": 1797789198451
     },
     {
       "id": "rl_wasaya_fb1",
@@ -34686,7 +34706,7 @@
       "likedBy": [],
       "views": 720,
       "comments": [],
-      "createdAt": 1797773326635
+      "createdAt": 1797788998451
     },
     {
       "id": "rl_fawaz_fb1",
@@ -34705,7 +34725,7 @@
       "likedBy": [],
       "views": 560,
       "comments": [],
-      "createdAt": 1797772926635
+      "createdAt": 1797788598451
     },
     {
       "id": "rl_forsan_fb2",
@@ -34724,7 +34744,7 @@
       "likedBy": [],
       "views": 495,
       "comments": [],
-      "createdAt": 1797772526635
+      "createdAt": 1797788198451
     },
     {
       "id": "rl_bro_fb2",
@@ -34743,7 +34763,7 @@
       "likedBy": [],
       "views": 430,
       "comments": [],
-      "createdAt": 1797772126635
+      "createdAt": 1797787798451
     },
     {
       "id": "rl_wasaya_fb2",
@@ -34762,7 +34782,7 @@
       "likedBy": [],
       "views": 410,
       "comments": [],
-      "createdAt": 1797771726635
+      "createdAt": 1797787398451
     },
     {
       "id": "rl_forsan_fb3",
@@ -34781,7 +34801,7 @@
       "likedBy": [],
       "views": 390,
       "comments": [],
-      "createdAt": 1797771326635
+      "createdAt": 1797786998451
     },
     {
       "id": "rl_kaz_fb1",
@@ -34800,7 +34820,7 @@
       "likedBy": [],
       "views": 670,
       "comments": [],
-      "createdAt": 1797770926635
+      "createdAt": 1797786598451
     }
   ],
   "offers": [
@@ -34810,14 +34830,14 @@
       "title": "عروض بروستاكي كفر شكر الرسمية",
       "body": "العرض الأول (130 ج) • العرض الثاني (140 ج) • العرض الثالث (155 ج) • العرض الرابع (165 ج) — متاحة مباشرة في منيو بروستاكي.",
       "storeId": "mx3ychntkag5o1",
-      "created_at": 1797771426635
+      "created_at": 1797787098451
     },
     {
       "id": "nw_1",
       "kind": "news",
       "title": "أسعار المطاعم الرسمية 100% + توصيل مباشر عبر واتساب",
       "body": "تصفح المنيوهات الأصلية لمطاعم كفر شكر وتصفا وبنها بسعر المطعم الرسمي والدفع عند الاستلام.",
-      "created_at": 1797773226635
+      "created_at": 1797788898451
     }
   ],
   "reviews": []
