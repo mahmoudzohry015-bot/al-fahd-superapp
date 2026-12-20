@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>أوردرك | Orderak SuperApp</title>
+  <meta name="application-name" content="أوردرك | Orderak SuperApp">
+  <meta name="apple-mobile-web-app-title" content="أوردرك">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="أوردرك (Orderak) — أكل ومقاضي كفر شكر وتصفا وبنها بالسعر الرسمي">
+  <meta property="og:description" content="اطلب شاورما، بروستد، ماكدونالدز، كنتاكي، كشري وسوبر ماركت بسعر المطعم الرسمي 100% — واتساب فوري والدفع عند الاستلام كاش.">
+  <meta property="og:image" content="/logo.jpg?v=390">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/logo.jpg?v=390">
+  <link rel="apple-touch-icon" href="/logo.jpg?v=390">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css?v=391">
+</head>
+<body>
+<div class="toast" id="toast"></div>
+
+<div id="welcomeGate" class="welcome-gate hide">
+  <div class="welcome-card">
+    <div style="text-align:center;margin-bottom:14px">
+      <img src="/logo.jpg?v=390" class="keep-img" style="width:84px;height:84px;border-radius:22px;box-shadow:0 8px 20px rgba(255,107,0,0.28);margin-bottom:10px" alt="Orderak">
+      <h2 id="wgTitle" style="font-weight:900;font-size:21px;margin:0;color:#0f172a">أهلاً بك في أوردرك (Orderak)</h2>
+      <p id="wgSub" style="color:#64748b;font-size:12.5px;margin:5px 0 0">اختر لغتك أولاً ثم سجل اسمك ورقمك ومنطقتك للدخول</p>
+    </div>
+    <div style="font-size:12px;font-weight:900;color:#334155" id="wgLangLbl">1️⃣ اختر لغة التطبيق / Choose App Language:</div>
+    <div class="lang-grid">
+      <button type="button" id="wgLangAr" class="lang-choice on" onclick="pickGateLang('ar')">
+        <div style="font-size:26px">🇪🇬</div>
+        <div style="font-weight:900;font-size:13.5px;margin-top:4px">العربية (مصري)</div>
+        <div style="font-size:10.5px;color:#64748b">واجهة عربية كاملة</div>
+      </button>
+      <button type="button" id="wgLangEn" class="lang-choice" onclick="pickGateLang('en')">
+        <div style="font-size:26px">🌍</div>
+        <div style="font-weight:900;font-size:13.5px;margin-top:4px">English</div>
+        <div style="font-size:10.5px;color:#64748b">Full English UI</div>
+      </button>
+    </div>
+    <label id="wgNameLbl" style="font-size:12px;font-weight:800">الاسم الكامل (حتى 3 أسماء بحد أقصى)</label>
+    <input id="wgName" maxlength="42" placeholder="مثال: أحمد محمد علي">
+    <label id="wgPhoneLbl" style="font-size:12px;font-weight:800">رقم الموبايل (11 رقم مصري)</label>
+    <input id="wgPhone" inputmode="tel" maxlength="11" placeholder="010xxxxxxxx">
+    <label id="wgAreaLbl" style="font-size:12px;font-weight:800">اختر منطقتك / قريتك</label>
+    <select id="wgZoneSelect" style="margin-bottom:8px" onchange="onGateZoneChange()">
+      <option value="وسط كفر شكر">🏙️ وسط كفر شكر (شارع جمال عبد الناصر والمدينة)</option>
+      <option value="المنطقة الجديدة والامتداد">✨ المنطقة الجديدة / امتداد جمال عبد الناصر ومجلس المدينة</option>
+      <option value="البر الشرقي وكورنيش الممشى">🌊 البر الشرقي وكورنيش الممشى الجديد</option>
+      <option value="قرية تصفا">📍 قرية تصفا (منفصلة)</option>
+      <option value="قرية كفر تصفا">📍 قرية كفر تصفا (منفصلة)</option>
+      <option value="قرية أسنيت">📍 قرية أسنيت</option>
+      <option value="قرية كفر منصور">📍 قرية كفر منصور</option>
+      <option value="قرية الشقر">📍 قرية الشقر</option>
+      <option value="قرية برقطا">📍 قرية برقطا</option>
+      <option value="مدينة بنها">🌆 مدينة بنها (الاستاد / الفلل / الكورنيش)</option>
+      <option value="__custom">✍️ قرية أو منطقة أخرى (اكتبها بنفسك)</option>
+    </select>
+    <input id="wgCustomArea" class="hide" placeholder="اكتب اسم قريتك أو منطقتك...">
+    <label id="wgStreetLbl" style="font-size:12px;font-weight:800">العنوان بالتفصيل داخل المنطقة (مطلوب)</label>
+    <input id="wgStreet" placeholder="مثال: الشارع الكبير، بجوار المسجد الكبير، منزل رقم 5...">
+    <button id="wgStartBtn" class="btn" style="margin-top:12px;font-size:15px;padding:14px" onclick="completeWelcomeOnboarding()">🚀 ابدأ الطلب الآن</button>
+  </div>
+</div>
+
+<div id="bioGate" class="sheet hide" style="z-index:120;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;background:#ffffff;color:#0f172a">
+  <img src="/logo.jpg?v=390" class="keep-img" style="width:96px;height:96px;border-radius:26px;border:3px solid #ff6b00;margin-bottom:14px">
+  <h2 data-i18n="bioTitle" style="font-weight:900;font-size:22px">حماية أوردرك 🔐</h2>
+  <p style="color:#64748b;font-size:13px;margin:8px 0 20px">امسح بصمة الإصبع أو الوجه لفتح التطبيق</p>
+  <button class="btn" style="max-width:280px" onclick="unlockBiometric()">👆 فتح بالبصمة / FaceID</button>
+  <button class="btn ghost" style="max-width:280px" onclick="unlockWithPin()">أو ادخل برمز PIN (1234)</button>
+</div>
+
+<div id="offlineGate" class="sheet hide" style="z-index:130;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px;text-align:center;background:#ffffff;color:#0f172a">
+  <div style="font-size:58px;margin-bottom:10px">📡</div>
+  <h2 data-i18n="offlineTitle" style="font-weight:900;font-size:21px;margin:0 0 8px">يلزم الاتصال بالإنترنت لتشغيل أوردرك</h2>
+  <p data-i18n="offlineDesc" style="color:#64748b;font-size:13.5px;line-height:1.7;max-width:340px;margin:0 0 20px">نعتمد على الإنترنت لجلب أحدث عروض المطاعم لحظة بلحظة وإرسال طلبك لواتساب المطعم في نفس اللحظة. شغّل الواي فاي أو باقة الموبايل للمتابعة.</p>
+  <button data-i18n="offlineBtn" class="btn" style="max-width:260px" onclick="recheckOnlineConnection()">🔄 إعادة فحص الاتصال الآن</button>
+</div>
+
+<div class="app-shell">
+  <div id="offlineBanner" class="offline-bar hide">📡 لا يوجد اتصال بالإنترنت — شغّل الواي فاي أو باقة الموبايل لإرسال الطلبات للمطاعم وتشغيل الريلز والمساعد الصوتي</div>
+  <div id="apkUpdateBanner" class="hide" style="background:linear-gradient(90deg,#0f172a,#ea580c);color:#fff;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;z-index:190">
+    <span id="apkUpdateText">🚀 يتوفر تحديث تلقائي جديد لتطبيق أوردرك!</span>
+    <button id="apkUpdateBtn" class="chip on" style="background:#fff;color:#ea580c;border:none;padding:4px 12px;font-size:11.5px;white-space:nowrap" onclick="triggerAutoApkUpdate()">تحديث الآن ⬇</button>
+  </div>
+  <div id="custView">
+    <!-- TAB 1: HOME (الرئيسية) -->
+    <section id="ct-home" class="pad-b">
+      <header class="chead">
+        <div class="chead-top">
+          <div class="brand-pill" onclick="goTab('home')">
+            <img src="/logo.jpg?v=390" class="keep-img" alt="Orderak">
+            <div style="min-width:0">
+              <div class="brand-name"><span data-i18n="brandName">أوردرك</span> <span class="brand-verified-dot" title="Orderak"></span></div>
+              <div class="loc-line" onclick="event.stopPropagation();goTab('addresses')">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span id="hdrAddr" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">اكتب منطقتك وعنوانك بحرية</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;opacity:0.7"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="head-actions">
+            <button id="langSwitchBtn" class="lang-pill" onclick="toggleAppLang()" title="Switch Arabic / English">EN</button>
+            <button class="ic-btn" title="الإعدادات" onclick="openSettingsSheet()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </button>
+            <button class="ic-btn" title="السلة" onclick="goTab('cart')">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span class="cnt hide" id="cartCnt">0</span>
+            </button>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" style="flex-shrink:0"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="q" data-i18n-ph="searchPlaceholder" placeholder="دور بالمصري: بروستاكي، بروستاتو، ماكدونالدز، كنتاكي، فرسان الشام..." oninput="onSmartSearch()">
+          <button id="voiceBtn" class="voice-btn" title="بحث صوتي" onclick="startVoiceSearch()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+          </button>
+          <button class="ask-btn" data-i18n="askBtn" onclick="openAsk()">✨ اسأل</button>
+        </div>
+      </header>
+
+      <div class="savings-strip">
+        <span class="trust-copy">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <span data-i18n="savingsBar">أسعار المطاعم الرسمية • الدفع عند الاستلام كاش</span>
+        </span>
+        <button data-i18n="refreshDeals" class="sync-mini-btn" onclick="manualLiveRefresh()">تحديث مباشر ↻</button>
+      </div>
+
+      <!-- Interactive Restaurant Stories Bar -->
+      <div class="stories-bar" id="storiesBar"></div>
+
+      <!-- Quick Mobile Actions Bento -->
+      <div class="quick-actions">
+        <div class="qa-btn qa-reels" onclick="goTab('reels')">
+          <div class="qa-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><polygon points="10 8 16 12 10 16 10 8"/></svg></div>
+          <div class="qa-lbl" data-i18n="qaReels">الريلز</div>
+        </div>
+        <div class="qa-btn qa-addr" onclick="goTab('addresses')">
+          <div class="qa-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="qa-lbl" data-i18n="qaAddr">عناويني</div>
+        </div>
+        <div class="qa-btn qa-cart" onclick="goTab('cart')">
+          <div class="qa-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div>
+          <div class="qa-lbl" data-i18n="qaCart">السلة</div>
+        </div>
+        <div class="qa-btn qa-ask" onclick="openAsk()">
+          <div class="qa-ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <div class="qa-lbl" data-i18n="qaAsk">اسأل أوردرك</div>
+        </div>
+      </div>
+
+      <!-- Elevated Editorial Hero Banner -->
+      <div id="heroBanner" style="padding:2px 14px 4px"></div>
+
+      <!-- Spotlight Video Reels Strip (Elevated Near Top) -->
+      <div class="sec-h" style="padding-top:10px">
+        <div class="sec-t" data-i18n="reelsHeading">فيديوهات وعروض المطاعم الحقيقية</div>
+        <button class="sec-more" data-i18n="seeAll" onclick="goTab('reels')">شاهد الكل ←</button>
+      </div>
+      <div class="reels-strip" id="homeReelsBar"></div>
+
+      <!-- Quick 1-Tap Reorder Bar -->
+      <div id="quickReorderSection" class="hide"></div>
+
+      <!-- Elmenus-Style Visual Dish-First Discovery -->
+      <div class="sec-h">
+        <div class="sec-t" data-i18n="cravingsTitle">🍽️ نفسك في إيه النهاردة؟</div>
+        <span class="sec-more" data-i18n="cravingsSub">اختر الأكلة فوراً</span>
+      </div>
+      <div class="dish-scroll" id="dishCravingsBar"></div>
+
+      <!-- Daily Real Restaurant Offers -->
+      <div class="sec-h">
+        <div class="sec-t" data-i18n="dailyOffersTitle">🔥 عروض المطاعم الحقيقية اليوم</div>
+      </div>
+      <div class="flash-scroll" id="fbOffersBox"></div>
+
+      <!-- Smart Category Grid -->
+      <div class="sec-h"><div class="sec-t" data-i18n="catsTitle">الأقسام</div></div>
+      <div class="cats-grid" id="catsGrid"></div>
+
+      <!-- AI Smart Recommendations -->
+      <div class="sec-h">
+        <div class="sec-t" data-i18n="aiRecsTitle">✨ ترشيحاتنا الذكية لك</div>
+        <span class="sec-more" id="aiMealTime" data-i18n="aiMealDefault">مخصص لك</span>
+      </div>
+      <div class="ai-scroll" id="aiRecsBox"></div>
+
+      <!-- Stores List + Multi-Parameter Smart Filters -->
+      <div class="sec-h">
+        <div class="sec-t" id="storesTitle" data-i18n="storesTitle">المطاعم والمتاجر المعتمدة</div>
+        <span class="sec-more" id="storesCount"></span>
+      </div>
+      <div id="cityFilterBar" style="display:flex;gap:6px;overflow-x:auto;padding:0 14px 6px">
+        <button class="chip on" id="city-all" data-i18n="cityAll" onclick="setCityFilter('all')">📍 كل المناطق</button>
+        <button class="chip" id="city-ks" data-i18n="cityKs" onclick="setCityFilter('كفر شكر')">🏙️ كفر شكر</button>
+        <button class="chip" id="city-bn" data-i18n="cityBn" onclick="setCityFilter('بنها')">🌆 بنها</button>
+      </div>
+      <div id="storeSortBar" style="display:flex;gap:6px;overflow-x:auto;padding:0 14px 8px">
+        <button class="chip on" id="srt-all" data-i18n="sortAll" onclick="setStoreSort('all')">الكل</button>
+        <button class="chip" id="srt-rating" data-i18n="sortRating" onclick="setStoreSort('rating')">⭐ الأعلى تقييماً</button>
+        <button class="chip" id="srt-fast" data-i18n="sortFast" onclick="setStoreSort('fast')">⏱️ الأسرع تحضيراً</button>
+        <button class="chip" id="srt-offers" data-i18n="sortOffers" onclick="setStoreSort('offers')">🔥 بها عروض</button>
+        <button class="chip" id="srt-open" data-i18n="sortOpen" onclick="setStoreSort('open')">✅ مفتوح الآن</button>
+      </div>
+      <div class="stores-list" id="storesList"></div>
+    </section>
+
+    <!-- TAB 2: CART & WHATSAPP CHECKOUT (السلة) -->
+    <section id="ct-cart" class="pad-b hide">
+      <header class="chead">
+        <div class="chead-top">
+          <div class="brand-name" style="color:#0f172a" data-i18n="cartHeading">🛒 السلة وإرسال الطلب للمطعم</div>
+        </div>
+      </header>
+      <div id="cartBody" style="padding:10px 0 30px"></div>
+    </section>
+
+    <!-- TAB 3: MY ORDERS (طلباتي) -->
+    <section id="ct-my" class="pad-b hide">
+      <header class="chead">
+        <div class="chead-top">
+          <div class="brand-name" style="color:#0f172a" data-i18n="myHeading">📋 طلباتي</div>
+          <button class="ic-btn" onclick="loadMyOrders()">🔄</button>
+        </div>
+      </header>
+      <div id="myList" style="padding-top:8px"></div>
+    </section>
+
+    <!-- TAB 4: SAVED ADDRESSES (عناويني) -->
+    <section id="ct-addresses" class="pad-b hide">
+      <header class="chead">
+        <div class="chead-top">
+          <div class="brand-name" style="color:#0f172a" data-i18n="addrHeading">📍 عناويني المحفوظة</div>
+        </div>
+      </header>
+      <div id="addressesTabBody" style="padding:10px 0 30px"></div>
+    </section>
+
+    <!-- TAB 5: FULLSCREEN VIDEO REELS (الريلز) -->
+    <section id="ct-reels" class="hide" style="padding:0;background:#000">
+      <div id="reelBox"></div>
+    </section>
+
+    <!-- FLOATING HOME CART BAR (Shows live count & instant checkout CTA above bottom nav) -->
+    <div id="homeCartFloat" class="home-cart-float hide">
+      <button onclick="openCart()" class="home-cart-btn">
+        <span class="hcb-right">
+          <span class="hcb-ic">🛍️</span>
+          <span><span data-i18n="cartFloatReady">طلبك جاهز</span> (<span id="homeCartCnt">0</span> <span data-i18n="cartFloatItems">أصناف</span>)</span>
+        </span>
+        <span class="hcb-left">
+          <span id="homeCartTotal">0 ج</span>
+          <span class="hcb-go" data-i18n="cartFloatGo">عرض السلة ⬅️</span>
+        </span>
+      </button>
+    </div>
+
+    <!-- 5-TAB ARCHITECTURAL GLASS BOTTOM NAVIGATION -->
+    <nav class="tbar">
+      <button id="ctb-home" class="on" onclick="goTab('home')">
+        <span class="ti"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+        <span data-i18n="tabHome">الرئيسية</span>
+      </button>
+      <button id="ctb-reels" onclick="goTab('reels')">
+        <span class="ti"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><polygon points="10 8 16 12 10 16 10 8"/></svg></span>
+        <span data-i18n="tabReels">الريلز</span>
+      </button>
+      <button id="ctb-cart" onclick="goTab('cart')">
+        <span class="ti"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+        <span data-i18n="tabCart">السلة</span>
+        <span class="nb hide" id="cartNavNb">0</span>
+      </button>
+      <button id="ctb-my" onclick="goTab('my')">
+        <span class="ti"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+        <span data-i18n="tabMy">طلباتي</span>
+        <span class="nb hide" id="myNb">0</span>
+      </button>
+      <button id="ctb-addresses" onclick="goTab('addresses')">
+        <span class="ti"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <span data-i18n="tabAddresses">عناويني</span>
+      </button>
+    </nav>
+
+    <!-- SLEEK OBSIDIAN FLOATING EGYPTIAN VOICE ASSISTANT -->
+    <button id="voiceFab" class="voice-fab" onclick="openVoiceAssistant()" title="المساعد الصوتي الذكي بالمصري">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+    </button>
+  </div>
+
+  <!-- STORE DETAIL SHEET -->
+  <div id="storeSheet" class="sheet hide">
+    <div class="shead">
+      <button class="back" onclick="closeSheet('storeSheet')">→</button>
+      <h2 id="spName">المتجر</h2>
+      <button class="ic-btn" onclick="shareStore()">📤</button>
+    </div>
+    <div id="spCover"></div>
+    <div id="spTabs" style="display:flex;gap:8px;padding:8px 14px">
+      <button class="chip on" id="spT-menu" data-i18n="storeTabMenu" onclick="switchStoreTab('menu')">🍽️ المنيو</button>
+      <button class="chip" id="spT-reviews" data-i18n="storeTabReviews" onclick="switchStoreTab('reviews')">⭐ التقييمات</button>
+      <button class="chip" id="spT-info" data-i18n="storeTabInfo" onclick="switchStoreTab('info')">📞 تواصل ومعلومات</button>
+    </div>
+    <div id="spBody"></div>
+    <div style="height:96px"></div>
+    <div id="spCartFloat" class="hide" style="position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:532px;z-index:115">
+      <button class="btn" onclick="closeSheet('storeSheet');openCart()" style="justify-content:space-between;padding:14px 18px">
+        <span>🛒 عرض السلة وإتمام الطلب (<span id="spCartCnt">0</span>)</span>
+        <span id="spCartTotal" style="background:rgba(0,0,0,0.22);padding:3px 10px;border-radius:10px">0 ج</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- AI ASSISTANT SHEET -->
+  <div id="askSheet" class="sheet hide">
+    <div class="shead">
+      <button class="back" onclick="closeSheet('askSheet')">→</button>
+      <h2 data-i18n="askTitle">🤖 مساعد أوردرك الذكي</h2>
+      <button class="chip" data-i18n="waBtnShort" style="background:#10b981;color:#fff;border:none" onclick="openWhatsappSupport()">واتساب</button>
+    </div>
+    <div id="askLog" style="padding:14px 14px 100px"></div>
+    <div style="position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:560px;background:#ffffff;padding:10px 14px;border-top:1px solid var(--line);display:flex;gap:8px">
+      <input id="askIn" data-i18n-ph="askPlaceholder" placeholder="اسألني عن أي مطعم أو وجبة..." onkeydown="if(event.key==='Enter')sendAsk()">
+      <button class="btn" data-i18n="sendBtn" style="width:86px;margin:0" onclick="sendAsk()">إرسال</button>
+    </div>
+  </div>
+</div>
+
+<!-- FULL-SCREEN SETTINGS & SECURITY DRAWER -->
+<div id="settingsSheet" class="sheet hide">
+  <div class="shead">
+    <button class="back" onclick="closeSheet('settingsSheet')">→</button>
+    <h2 id="stHeadTitle">⚙️ الإعدادات والأمان والتوصيل</h2>
+  </div>
+  <div id="settingsBody" style="padding:14px 14px 40px"></div>
+</div>
+
+<!-- FULL-SCREEN STORY VIEWER (World-Class Edge-to-Edge Stories) -->
+<div id="storyFullscreen" class="story-fs hide"></div>
+
+<!-- MODAL (Direct Child of Body — Never Clipped) -->
+<div id="modalWrap" class="modal-backdrop hide" onclick="if(event.target===this)closeModal()">
+  <div class="modal-card" id="modalBody"></div>
+</div>
+
+<script src="/js/i18n.js?v=391"></script>
+<script src="/js/core.js?v=391"></script>
+<script src="/js/customer.js?v=391"></script>
+<script src="/js/reels.js?v=391"></script>
+<script src="/js/features.js?v=391"></script>
+</body>
+</html>
