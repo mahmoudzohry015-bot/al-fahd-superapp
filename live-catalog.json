@@ -1,12 +1,13 @@
 {
-  "version": "3.9.2",
-  "updatedAt": 1797851345301,
-  "feedSig": "618ecb7c7f5d",
+  "version": "4.0.0",
+  "updatedAt": 1798126500000,
+  "feedSig": "orderak_v400_locked",
   "mediaBaseUrl": "https://raw.githubusercontent.com/mahmoudzohry015-bot/al-fahd-superapp/main/public",
   "meta": {
-    "version": "3.9.2",
-    "latestApkVersion": "3.9.1",
-    "latestApkUrl": "https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.1/Orderak-v3.9.1.apk",
+    "version": "4.0.0",
+    "latestApkVersion": "4.0.0",
+    "latestApkUrl": "https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v4.0.0/Orderak-v4.0.0.apk",
+    "cloudLocked": true,
     "theme": "classic",
     "mediaBaseUrl": "https://raw.githubusercontent.com/mahmoudzohry015-bot/al-fahd-superapp/main/public",
     "banners": [
@@ -21,7 +22,7 @@
     ],
     "createdAt": 1797851344846,
     "lastBackupAt": 1797851344846,
-    "feedSig": "618ecb7c7f5d",
+    "feedSig": "orderak_v400_locked",
     "bundledMedia": [
       "img/b_e69cbbbf-b2f9-4a97-9cd0-ee121b45095b.jpg",
       "img/b_f14d566d-5034-4782-a0f5-e0464cd52566.jpg",
