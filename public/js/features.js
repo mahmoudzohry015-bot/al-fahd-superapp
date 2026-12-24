@@ -873,29 +873,9 @@ function openNotifications() {
   `);
 }
 
-function openAddStoreModal() {
-  openModal(`
-    <h3 style="font-weight:900;margin-bottom:8px">🏪 سجّل مطعمك أو متجرك في أوردرك</h3>
-    <label>اسم المتجر</label><input id="asName" placeholder="مثال: مطعم البركة">
-    <label>القسم</label><select id="asCat"><option>مطاعم</option><option>ماركت</option><option>كافيه</option><option>خدمات</option></select>
-    <label>نسبة الخصم الحصري لتطبيق أوردرك %</label><input id="asDisc" type="number" value="15">
-    <label>أصناف مبدئية (الصنف - السعر في كل سطر)</label><textarea id="asItems" rows="3" placeholder="وجبة فراخ - 150&#10;كريب ميكس - 110"></textarea>
-    <button class="btn" onclick="submitNewStore()">إضافة المتجر فوراً ✅</button>
-  `);
-}
+function openAddStoreModal() { toast('إضافة أو تعديل المطاعم يتم عبر الإدارة السحابية الرسمية فقط 🔒'); }
 
-async function submitNewStore() {
-  const name = ($('asName').value || '').trim();
-  if (!name) return toast('اكتب اسم المتجر');
-  const items = ($('asItems').value || '').split('\n').map(l => {
-    const [nm, pr] = l.split('-');
-    return nm && pr ? { name: nm.trim(), price: Number(pr.trim()) || 100 } : null;
-  }).filter(Boolean);
-  await api('/api/stores', 'POST', { name, category: $('asCat').value, discountPct: Number($('asDisc').value || 15), items });
-  closeModal();
-  await loadBootstrap(true);
-  toast('تمت إضافة المتجر بنجاح 🎉');
-}
+async function submitNewStore() { toast('التطبيق للقراءة والطلب فقط 🔒'); }
 
 // ===== Live Social Proof Ticker =====
 (async function initLiveTicker() {
@@ -1014,7 +994,7 @@ async function claimMissionReward(missionId) {
 }
 
 // ===== Daily Facebook Page Growth & Viral Post Generator =====
-const ORDERAK_APK_LINK = 'https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.1/Orderak-v3.9.1.apk';
+const ORDERAK_APK_LINK = 'https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v4.0.0/Orderak-v4.0.0.apk';
 
 const FB_VIRAL_TEMPLATES = [
   {
