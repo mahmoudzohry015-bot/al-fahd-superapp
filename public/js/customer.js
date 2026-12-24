@@ -1369,7 +1369,7 @@ function renderOffersTab(mode) {
 function shareStore() {
   const s = STATE.stores.find(x => x.id === STATE.openStoreId);
   if (!s) return;
-  const dl = (typeof ORDERAK_APK_LINK !== 'undefined' ? ORDERAK_APK_LINK : 'https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.1/Orderak-v3.9.1.apk');
+  const dl = (typeof ORDERAK_APK_LINK !== 'undefined' ? ORDERAK_APK_LINK : 'https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v4.0.0/Orderak-v4.0.0.apk');
   const txt = `🍽️ اطلب دلوقتي من «${s.name}» على تطبيق أوردرك (Orderak) بنفس سعر المطعم الرسمي 100% والدفع كاش عند الاستلام!\n\n📥 رابط تحميل التطبيق المجاني للأندرويد:\n${dl}`;
   if (navigator.share) navigator.share({ title: s.name, text: txt, url: dl }).catch(() => {});
   else openExternalLink(`https://wa.me/?text=${encodeURIComponent(txt)}`);
