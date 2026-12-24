@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.OrderakSplash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.OrderakApp</item>
+    </style>
+
+    <style name="Theme.OrderakApp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FF6B00</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">#F4F6FA</item>
+    </style>
+</resources>
