@@ -168,7 +168,7 @@ function unlockWithPin() {
   }
 }
 
-const APP_LOCAL_VERSION = '3.9.1';
+const APP_LOCAL_VERSION = '4.0.0'; function deepFreezeCatalog(obj) { if (!obj || typeof obj !== 'object' || Object.isFrozen(obj)) return obj; Object.freeze(obj); Object.keys(obj).forEach((k) => deepFreezeCatalog(obj[k])); return obj; }
 function compareAppSemver(a, b) {
   const pa = String(a || '0').split('.').map(n => parseInt(n, 10) || 0);
   const pb = String(b || '0').split('.').map(n => parseInt(n, 10) || 0);
@@ -196,7 +196,7 @@ function checkAutoApkUpgrade() {
   }
 }
 function triggerAutoApkUpdate() {
-  const url = String(STATE.meta?.latestApkUrl || 'https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.1/Orderak-v3.9.1.apk');
+  const url = String(STATE.meta?.latestApkUrl || 'https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v4.0.0/Orderak-v4.0.0.apk');
   openExternalLink(url);
 }
 
@@ -369,7 +369,7 @@ async function loadBootstrap(silent = false) {
     STATE.offers = d.offers || [];
     STATE.reviews = d.reviews || [];
     STATE.codes = d.codes || [];
-    STATE.notifications = d.notifications || [];
+    STATE.notifications = d.notifications || []; deepFreezeCatalog(STATE.stores); deepFreezeCatalog(STATE.settings); deepFreezeCatalog(STATE.meta); deepFreezeCatalog(STATE.zones); deepFreezeCatalog(STATE.offers); deepFreezeCatalog(STATE.fbOffers);
     reconcileCartWithStores();
     applyTheme(STATE.meta.theme);
     checkAutoApkUpgrade();
