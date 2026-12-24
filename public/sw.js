@@ -1,4 +1,4 @@
-const CACHE_NAME = 'orderak-v391';
+const CACHE_NAME = 'orderak-v400';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
