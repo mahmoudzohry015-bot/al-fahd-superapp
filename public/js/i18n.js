@@ -494,20 +494,12 @@
         <button class="chip on" onclick="closeSheet('settingsSheet');if(typeof openViralGrowthHub==='function')openViralGrowthHub()">${isEn ? 'Open' : 'انشر واطبع QR'}</button>
       </div>
 
-      <div class="settings-row" style="border-color:#bfdbfe;background:#eff6ff">
+      <div class="settings-row" style="border-color:#cbd5e1;background:#f8fafc">
         <div>
-          <div style="font-weight:900;font-size:14px;color:#1e3a8a">${isEn ? '📣 Facebook Page Post & Growth Studio' : '📣 صانع منشورات صفحة فيسبوك لزيادة المشاهدات'}</div>
-          <div style="font-size:11.5px;color:#1d4ed8">${isEn ? 'Generate daily high-reach posts with APK link' : 'جهز بوستات يومية جاهزة للنسخ والنشر على صفحة أوردرك مع رابط الـ APK'}</div>
+          <div style="font-weight:900;font-size:14px;color:#0f172a">${isEn ? '🛡️ Cloud-Locked Protection (Read-Only)' : '🛡️ الحماية السحابية المقفلة (للقراءة والطلب فقط)'}</div>
+          <div style="font-size:11.5px;color:#475569">${isEn ? 'Stores, prices & offers sync from official cloud only' : 'المتاجر والأسعار والعروض محمية ومقفلة سحابياً ضد التعديل المحلي'}</div>
         </div>
-        <button class="chip on" style="background:#1877f2;border-color:#1877f2" onclick="closeSheet('settingsSheet');if(typeof openFbViralStudio==='function')openFbViralStudio()">${isEn ? 'Open' : 'افتح الاستوديو'}</button>
-      </div>
-
-      <div class="settings-row" style="border-color:#a7f3d0;background:#ecfdf5">
-        <div>
-          <div style="font-weight:900;font-size:14px;color:#065f46">${isEn ? '💬 Meta WhatsApp Support & Complaints Bot' : '💬 بوت خدمة العملاء والشكاوى (Meta WhatsApp API)'}</div>
-          <div style="font-size:11.5px;color:#047857">${isEn ? 'Auto-reply guide & complaint tickets via Meta Cloud API' : 'يرد تلقائياً على أسئلة العملاء ويسجل الشكاوى — اضغط للاختبار والربط'}</div>
-        </div>
-        <button class="chip on" style="background:#059669;border-color:#059669" onclick="closeSheet('settingsSheet');if(typeof openWaBotStudio==='function')openWaBotStudio()">${isEn ? 'Test & Link' : 'تجربة وربط'}</button>
+        <span class="chip" style="background:#e2e8f0;color:#334155;border-color:#cbd5e1">${isEn ? 'Locked 🔒' : 'مقفل 🔒'}</span>
       </div>
 
       <div class="settings-row" style="display:block;background:#f8fafc">
