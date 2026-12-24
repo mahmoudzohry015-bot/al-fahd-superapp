@@ -1,57 +1,88 @@
-name: Build Signed Native Android APK & AAB
+name: Build Signed Orderak v4.0.0 Cloud-Locked APK
 
 on:
   workflow_dispatch:
   push:
     branches: [ main, master ]
+    paths:
+      - 'native-android/**'
+      - 'public/**'
+      - 'live-catalog.json'
+      - '.github/workflows/build-apk.yml'
 
 permissions:
   contents: write
 
 jobs:
-  build-native-apk:
+  build-orderak-apk:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack Project Archive
-        run: unzip -o al-fahd-superapp-package.zip
+
+      - name: Sync Locked Customer Web Assets & Orderak Icons
+        run: |
+          rm -f native-android/local.properties
+          rm -rf native-android/app/src/main/java/app/alfahd
+          rm -rf native-android/app/src/main/res/mipmap-anydpi*
+          rm -rf native-android/app/src/main/assets/www/*
+          mkdir -p native-android/app/src/main/assets/www
+          cp -r public/* native-android/app/src/main/assets/www/
+          echo "window.ORDERAK_READONLY_LOCKED = true;" > native-android/app/src/main/assets/www/js/staff.js
+          cp live-catalog.json native-android/app/src/main/assets/seed_bootstrap.json
+          for dir in mipmap-mdpi mipmap-hdpi mipmap-xhdpi mipmap-xxhdpi mipmap-xxxhdpi; do
+            mkdir -p "native-android/app/src/main/res/$dir"
+            rm -f "native-android/app/src/main/res/$dir/"*.png "native-android/app/src/main/res/$dir/"*.webp
+            cp public/logo.jpg "native-android/app/src/main/res/$dir/ic_launcher.jpg"
+            cp public/logo.jpg "native-android/app/src/main/res/$dir/ic_launcher_round.jpg"
+          done
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Build Native Release APK & AAB
+
+      - name: Generate Orderak Signing Keystore
+        run: |
+          rm -f native-android/orderak-release.jks
+          keytool -genkey -v -keystore native-android/orderak-release.jks \
+            -alias orderak -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass Orderak2026! -keypass Orderak2026! \
+            -dname "CN=Orderak App, O=Orderak, C=EG"
+
+      - name: Build Signed Orderak v4.0.0 Release APK
         working-directory: native-android
         run: |
-          gradle assembleRelease bundleRelease --no-daemon
-      - name: Sign Release APK & AAB
+          gradle assembleRelease --no-daemon
+
+      - name: Align & Verify Release APK
         run: |
-          keytool -genkey -v -keystore native-android/release.jks -alias alfahd -keyalg RSA -keysize 2048 -validity 10000 -storepass Alfahd2026! -keypass Alfahd2026! -dname "CN=AlFahd App, O=AlFahd, C=EG"
           BT_DIR=$(ls -d "${ANDROID_HOME}"/build-tools/* | sort -V | tail -n 1)
-          "${BT_DIR}/zipalign" -v -p 4 native-android/app/build/outputs/apk/release/app-release-unsigned.apk al-fahd-aligned.apk
-          "${BT_DIR}/apksigner" sign --ks native-android/release.jks --ks-pass pass:Alfahd2026! --out al-fahd-release-signed.apk al-fahd-aligned.apk
-          jarsigner -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore native-android/release.jks -storepass Alfahd2026! native-android/app/build/outputs/bundle/release/app-release.aab alfahd
+          if [ -f native-android/app/build/outputs/apk/release/app-release.apk ]; then
+            cp native-android/app/build/outputs/apk/release/app-release.apk Orderak-v4.0.0.apk
+          else
+            "${BT_DIR}/zipalign" -v -p 4 native-android/app/build/outputs/apk/release/app-release-unsigned.apk Orderak-aligned.apk
+            "${BT_DIR}/apksigner" sign --ks native-android/orderak-release.jks --ks-pass pass:Orderak2026! --out Orderak-v4.0.0.apk Orderak-aligned.apk
+          fi
+          "${BT_DIR}/apksigner" verify --verbose Orderak-v4.0.0.apk
+
       - uses: actions/upload-artifact@v4
         with:
-          name: AlFahd-Native-Android-Signed
-          path: |
-            al-fahd-release-signed.apk
-            native-android/app/build/outputs/bundle/release/app-release.aab
-      - name: Commit Direct APK, Live Catalog & Reels to Repo
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f al-fahd-release-signed.apk live-catalog.json public/reels/ .github/workflows/build-apk.yml
-          git commit -m "Publish v3.3.0 signed APK, live catalog & Reels [skip ci]" || echo "No changes"
-          git push origin HEAD:main
-      - name: Publish Public Direct Release
+          name: Orderak-v4.0.0-APK
+          path: Orderak-v4.0.0.apk
+
+      - name: Publish Orderak v4.0.0 Public Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.3.0
-          name: Al-Fahd Native Android v3.3.0 (Play Store Ready)
+          tag_name: v4.0.0
+          name: Orderak v4.0.0 — تحديث سحابي مقفل وحزمة مستقلة (com.orderak.delivery)
           make_latest: true
-          files: |
-            al-fahd-release-signed.apk
-            native-android/app/build/outputs/bundle/release/app-release.aab
+          body: |
+            تحديث أوردرك v4.0.0:
+            - حزمة أندرويد مستقلة تماماً (`com.orderak.delivery`) بدون أي تعارض مع التطبيق القديم «الفهد آب» (تُثبّت فوراً بدون طلب مسح القديم).
+            - حماية سحابية مقفلة للقراءة والطلب فقط (إغلاق ومنع أي تعديل محلي أو لوحة تحكم داخل الـ APK مع ختم تحقق SHA-256).
+            - تحديث سحابي لحظي للمنيوهات والصور والريلز من السحابة الرسمية ولوجو أوردرك المستقل بالكامل.
+          files: Orderak-v4.0.0.apk
