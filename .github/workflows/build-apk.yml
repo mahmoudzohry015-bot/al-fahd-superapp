@@ -26,14 +26,58 @@ jobs:
           rm -rf native-android/app/src/main/res/mipmap-anydpi*
           rm -rf native-android/app/src/main/assets/www/*
           mkdir -p native-android/app/src/main/assets/www
-          cp -r public/* native-android/app/src/main/assets/www/
+
+          # Recover bundled Orderak logo, manifest, and any media assets from v3.9.1 if not committed to main/public
+          curl -L -sSf "https://github.com/mahmoudzohry015-bot/al-fahd-superapp/releases/download/v3.9.1/Orderak-v3.9.1.apk" -o /tmp/prev.apk || true
+          mkdir -p /tmp/prev_extract
+          if [ -s /tmp/prev.apk ]; then
+            unzip -q -o /tmp/prev.apk "assets/www/*" "res/mipmap-*/*" -d /tmp/prev_extract || true
+            if [ -d /tmp/prev_extract/assets/www ]; then
+              cp -r /tmp/prev_extract/assets/www/* native-android/app/src/main/assets/www/ || true
+            fi
+          fi
+
+          # Overlay latest Cloud-Locked v4.0.0 web assets from main/public
+          cp -rf public/* native-android/app/src/main/assets/www/
           echo "window.ORDERAK_READONLY_LOCKED = true;" > native-android/app/src/main/assets/www/js/staff.js
           cp live-catalog.json native-android/app/src/main/assets/seed_bootstrap.json
+
+          # Resolve Orderak launcher icon (public/logo.* -> extracted assets/www/logo.* -> extracted mipmap icon)
+          ICON_SRC=""
+          for cand in public/logo.jpg public/logo.png \
+                      native-android/app/src/main/assets/www/logo.jpg \
+                      native-android/app/src/main/assets/www/logo.png \
+                      /tmp/prev_extract/res/mipmap-xxxhdpi-v4/ic_launcher.jpg \
+                      /tmp/prev_extract/res/mipmap-xxxhdpi-v4/ic_launcher.png \
+                      /tmp/prev_extract/res/mipmap-xxxhdpi/ic_launcher.jpg \
+                      /tmp/prev_extract/res/mipmap-xxxhdpi/ic_launcher.png \
+                      /tmp/prev_extract/res/mipmap-xxhdpi-v4/ic_launcher.png; do
+            if [ -s "$cand" ]; then
+              ICON_SRC="$cand"
+              break
+            fi
+          done
+          if [ -z "$ICON_SRC" ]; then
+            ICON_SRC=$(find /tmp/prev_extract -type f \( -name "ic_launcher.*" -o -name "logo.*" \) | head -n 1 || true)
+          fi
+          if [ -z "$ICON_SRC" ] || [ ! -s "$ICON_SRC" ]; then
+            echo "ERROR: Could not locate Orderak launcher icon!"
+            exit 1
+          fi
+          echo "Using Orderak icon source: $ICON_SRC"
+          cp "$ICON_SRC" native-android/app/src/main/assets/www/logo.jpg || true
+
+          EXT="jpg"
+          if file "$ICON_SRC" | grep -qi "PNG"; then
+            EXT="png"
+          elif file "$ICON_SRC" | grep -qi "Web/P\|RIFF"; then
+            EXT="webp"
+          fi
           for dir in mipmap-mdpi mipmap-hdpi mipmap-xhdpi mipmap-xxhdpi mipmap-xxxhdpi; do
             mkdir -p "native-android/app/src/main/res/$dir"
-            rm -f "native-android/app/src/main/res/$dir/"*.png "native-android/app/src/main/res/$dir/"*.webp
-            cp public/logo.jpg "native-android/app/src/main/res/$dir/ic_launcher.jpg"
-            cp public/logo.jpg "native-android/app/src/main/res/$dir/ic_launcher_round.jpg"
+            rm -f "native-android/app/src/main/res/$dir/"*.png "native-android/app/src/main/res/$dir/"*.jpg "native-android/app/src/main/res/$dir/"*.webp
+            cp "$ICON_SRC" "native-android/app/src/main/res/$dir/ic_launcher.${EXT}"
+            cp "$ICON_SRC" "native-android/app/src/main/res/$dir/ic_launcher_round.${EXT}"
           done
 
       - uses: actions/setup-java@v4
